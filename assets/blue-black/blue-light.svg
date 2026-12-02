@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="262" viewBox="0 0 960 262" role="img" aria-labelledby="title">
 <title id="title">bo818od</title>
 <defs>
-  <radialGradient id="sky" cx="79%" cy="28%" r="79%"><stop stop-color="#142e62"/><stop offset=".53" stop-color="#091329"/><stop offset="1" stop-color="#05070c"/></radialGradient>
-  <linearGradient id="thread"><stop stop-color="#417dff" stop-opacity="0"/><stop offset=".4" stop-color="#407bff" stop-opacity=".28"/><stop offset=".73" stop-color="#99caff"/><stop offset="1" stop-color="#286cff" stop-opacity=".4"/></linearGradient>
+  <radialGradient id="sky" cx="79%" cy="28%" r="79%"><stop stop-color="#173b83"/><stop offset=".53" stop-color="#0b1c3f"/><stop offset="1" stop-color="#05070c"/></radialGradient>
+  <linearGradient id="thread"><stop stop-color="#417dff" stop-opacity="0"/><stop offset=".4" stop-color="#407bff" stop-opacity=".28"/><stop offset=".73" stop-color="#99caff"/><stop offset="1" stop-color="#ac79ff" stop-opacity=".83"/></linearGradient>
   <clipPath id="frame"><rect width="960" height="262" rx="14"/></clipPath>
 </defs>
 <g clip-path="url(#frame)">
