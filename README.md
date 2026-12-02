@@ -4,6 +4,8 @@
 
 Python과 웹 개발을 공부하며 실습한 코드를 기록하고 있어요.
 
+[Naver Blog](https://blog.naver.com/bo818od/) · [Instagram](https://instagram.com/bo818od) · [Gmail](mailto:bokyeong818@gmail.com)
+
 ## 실습 기록
 
 - [**16th_d02**](https://github.com/bo818od/16th_d02) · HTML, CSS, JavaScript로 만든 웹 실습
