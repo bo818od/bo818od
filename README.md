@@ -27,10 +27,6 @@
   <img src="./assets/look-beyond/languages-by-repo.svg" width="48%" alt="Top Languages by Repo · 공개 저장소 기준 언어 비중">
 </p>
 
-<p align="center">
-  <a href="https://codemaru.bnbong.com/"><img src="https://codemaru.bnbong.com/api/card.svg?github=bo818od&amp;theme=dark" width="76%" alt="보유한 공개 GitHub 활동으로 생성한 Codemaru 카드"></a>
-</p>
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/contribution-snake-dark.svg?v=3">
   <img src="./assets/contribution-snake.svg?v=3" width="100%" alt="피콕블루 뱀이 GitHub 기여 달력을 지나가는 애니메이션">
