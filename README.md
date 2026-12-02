@@ -1,23 +1,27 @@
 <div align="center">
-  <img src="./banner.svg" width="100%" alt="bo818od · GitHub 프로필">
-  <p>안녕하세요! HTML과 Python 실습을 기록하고 있어요.</p>
-  <p>
-    <a href="https://github.com/bo818od/16th_d02"><img alt="HTML 실습" src="https://img.shields.io/badge/HTML-2154A3?style=for-the-badge&amp;logo=html5&amp;logoColor=white"></a>
-    <a href="https://github.com/bo818od/SSAFYPYTHON"><img alt="Python 실습 자료" src="https://img.shields.io/badge/Python-1768B3?style=for-the-badge&amp;logo=python&amp;logoColor=white"></a>
-  </p>
+  <img src="./banner.svg?rev=2" alt="bo818od — Development Log" width="100%">
+  <h3>배운 건 코드로 남기고, 다음엔 더 잘 만들기.</h3>
 </div>
 
-## 📂 실습 저장소
+### 기술 스택
 
-| 저장소 | 내용 |
-| :--- | :--- |
-| [**16th_d02**](https://github.com/bo818od/16th_d02) | `index.html`로 구성된 HTML 실습 |
-| [**SSAFYPYTHON**](https://github.com/bo818od/SSAFYPYTHON) | Python 실습 자료를 포크한 저장소 |
+<a href="https://github.com/bo818od/16th_d02"><img alt="HTML" src="https://img.shields.io/badge/HTML-2054BC?style=for-the-badge&amp;logo=html5&amp;logoColor=white"></a>
+<a href="https://github.com/bo818od/SSAFYPYTHON"><img alt="Python" src="https://img.shields.io/badge/Python-12628E?style=for-the-badge&amp;logo=python&amp;logoColor=white"></a>
 
-## 📈 GitHub 활동
+### GitHub 통계
 
 <div align="center">
-  <a href="https://github.com/bo818od#contribution-activity">
-    <img width="100%" alt="bo818od의 전체 기여 수와 연속 활동 기록" src="https://streak-stats.demolab.com/?user=bo818od&amp;theme=github-dark-blue&amp;hide_border=true">
-  </a>
+  <img width="49%" src="https://github-readme-stats-fast.vercel.app/api?username=bo818od&amp;show_icons=true&amp;hide_rank=true&amp;bg_color=0B2141&amp;title_color=92CCFF&amp;text_color=DBEDFF&amp;icon_color=62BAFF&amp;hide_border=true" alt="공개 GitHub 기여 통계">
+  <img width="49%" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=bo818od&amp;layout=donut&amp;hide=SVG&amp;bg_color=0B2141&amp;title_color=92CCFF&amp;text_color=DBEDFF&amp;hide_border=true" alt="공개 저장소의 언어 비중 도넛 차트">
 </div>
+
+### Codemaru
+
+<div align="center">
+  <a href="https://codemaru.bnbong.com/"><img width="76%" src="https://codemaru.bnbong.com/api/card.svg?github=bo818od&amp;theme=dark&amp;compact=true" alt="bo818od의 GitHub 공개 활동을 요약한 Codemaru 카드"></a>
+</div>
+
+### 실습 저장소
+
+- [**16th_d02**](https://github.com/bo818od/16th_d02) · HTML 실습
+- [**SSAFYPYTHON**](https://github.com/bo818od/SSAFYPYTHON) · Python 실습 자료 포크
