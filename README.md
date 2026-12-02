@@ -1,17 +1,15 @@
-<img src="./assets/blue-black/profile-hero.svg" width="100%" alt="bo818od · Python and Web Development">
+<img src="./assets/blue-black/blue-light.svg" width="100%" alt="bo818od · Python and Web Development">
 
-<img src="./assets/blue-black/section-about.svg" width="100%" alt="About Me">
+> 배운 것을, 한 줄씩.
 
 Python과 웹 개발을 공부하며 실습한 코드를 기록하고 있어요.
 
-<img src="./assets/blue-black/section-projects.svg" width="100%" alt="Featured Repositories">
+## 실습 기록
 
-<p>
-  <a href="https://github.com/bo818od/16th_d02"><img src="./assets/blue-black/feature-web.svg" width="49%" alt="16th_d02 · HTML, CSS, JavaScript 실습"></a>
-  <a href="https://github.com/bo818od/SSAFYPYTHON"><img src="./assets/blue-black/feature-python.svg" width="49%" alt="SSAFYPYTHON · Python 실습 자료 포크"></a>
-</p>
+- [**16th_d02**](https://github.com/bo818od/16th_d02) · HTML, CSS, JavaScript로 만든 웹 실습
+- [**SSAFYPYTHON**](https://github.com/bo818od/SSAFYPYTHON) · Python 실습 자료를 모아 둔 포크
 
-<img src="./assets/blue-black/section-skills.svg" width="100%" alt="Skills">
+## Skills
 
 ### Languages
 
@@ -20,8 +18,6 @@ Python과 웹 개발을 공부하며 실습한 코드를 기록하고 있어요.
 ### Web
 
 <img src="./assets/skills-web.svg" width="138" alt="HTML, CSS">
-
-<img src="./assets/blue-black/section-activity.svg" width="100%" alt="GitHub Activity">
 
 <h3>🌱 3D Isometric Contribution Grass</h3>
 
