@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 230" width="960" height="230">
+<style>
+.panel{fill:#f0f7ff;stroke:#cfE2fb}.ink{fill:#10294c}.muted{fill:#345d89}.blue{stroke:#2775c9}.orbit{stroke:#8db9ee}.dot{fill:#3282dc}.chip{fill:#deeeff}
+@media(prefers-color-scheme:dark){.panel{fill:#11223b;stroke:#29486c}.ink{fill:#e8f3ff}.muted{fill:#aed0f7}.blue{stroke:#77baff}.orbit{stroke:#4d80b5}.dot{fill:#8bc6ff}.chip{fill:#1e3d62}}
+</style>
+<rect class="panel" x="1" y="1" width="958" height="228" rx="23"/>
+<g font-family="system-ui, Segoe UI, sans-serif"><text class="muted" x="55" y="68" font-size="17" letter-spacing="3">GITHUB / BO818OD</text>
+<text class="ink" x="51" y="139" font-size="67" font-weight="720" letter-spacing="-2">bo818od</text>
+<text class="muted" x="56" y="177" font-size="19">HTML &amp; Python</text>
+<g fill="none" stroke-width="2"><circle class="orbit" cx="772" cy="115" r="67"/><ellipse class="blue" cx="772" cy="115" rx="116" ry="32" transform="rotate(-26 772 115)"/><ellipse class="orbit" cx="772" cy="115" rx="116" ry="32" transform="rotate(27 772 115)"/></g>
+<circle class="dot" cx="772" cy="115" r="8"/><circle class="dot" cx="866" cy="67" r="5"/></g>
+</svg>
