@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="980" height="86" viewBox="0 0 980 86">
-<style>.bg{fill:#ffffff;stroke:#BCD9DD}.type{fill:#005B68}.wave{fill:#007788}</style>
+<style>.bg{fill:#ffffff;stroke:#BCD9DD}.type{fill:#005B68}.wave{fill:none;stroke:#007788;stroke-width:1.2}</style>
 <defs><clipPath id="footer"><rect x="1" y="1" width="978" height="84" rx="12"/></clipPath></defs>
 <rect class="bg" x="1" y="1" width="978" height="84" rx="12"/>
-<g clip-path="url(#footer)" class="wave"><path d="M0 67Q155 46 322 65T655 63T980 56V86H0Z" opacity=".14"/><path d="M0 75Q140 58 290 73T627 70T980 68V86H0Z" opacity=".23"/></g>
+<g clip-path="url(#footer)" class="wave"><path d="M0 67Q155 46 322 65T655 63T980 56" opacity=".14"/><path d="M0 75Q140 58 290 73T627 70T980 68" opacity=".23"/></g>
 <text x="490" y="43" text-anchor="middle" class="type" font-family="Georgia,serif" font-size="19">Thanks for visiting · bo818od</text>
 </svg>
