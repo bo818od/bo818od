@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="980" height="128" viewBox="0 0 980 128">
 <style>
-.en{font-family:Georgia,'Times New Roman',serif}.ko{font-family:'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif}.ui{font-family:system-ui,sans-serif}.base{fill:#ffffff;stroke:#BCD9DD}.text{fill:#005B68}.muted{fill:#35616b}.teal{fill:#006b77}.line{stroke:#27838d}.hair{stroke:#b0d4d8}.card{fill:#EDF7F8}.node{fill:#0b7886}
+.en{font-family:Georgia,'Times New Roman',serif}.ko{font-family:'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif}.ui{font-family:system-ui,sans-serif}.base{fill:#ffffff;stroke:#BCD9DD}.text{fill:#005B68}.muted{fill:#35616b}.teal{fill:#006b77}.line{stroke:#27838d}.hair{stroke:#b0d4d8}.card{fill:#FFFFFF;stroke:#BCD9DD}.node{fill:#0b7886}
 
 </style>
 
