@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="270" viewBox="0 0 960 270" role="img" aria-labelledby="title">
+  <title id="title">bo818od</title>
+  <defs>
+    <linearGradient id="background" x2="100%" y2="85%">
+      <stop stop-color="#071b3e"/>
+      <stop offset=".55" stop-color="#123f92"/>
+      <stop offset="1" stop-color="#2474d4"/>
+    </linearGradient>
+    <pattern id="dots" width="23" height="23" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#c6e6ff" opacity=".24"/>
+    </pattern>
+    <clipPath id="frame"><rect width="960" height="270" rx="23"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="960" height="270" fill="url(#background)"/>
+    <rect x="575" width="385" height="270" fill="url(#dots)"/>
+    <path d="M560 298L772 86Q813 45 855 86L1027 258V306Z" fill="#7dc7ff" opacity=".23"/>
+    <path d="M652 298L835 115Q875 75 915 115L1020 220V302Z" fill="#8fd5ff" opacity=".34"/>
+    <path d="M746 298L895 149Q933 111 971 149L1032 210V302Z" fill="#b5e5ff" opacity=".5"/>
+    <rect x="64" y="58" width="46" height="5" rx="2.5" fill="#78ccff"/>
+    <text x="60" y="146" fill="#fff" font-family="system-ui, Segoe UI, sans-serif" font-size="78" font-weight="750" letter-spacing="-3">bo818od</text>
+    <text x="65" y="192" fill="#d4ebff" font-family="system-ui, Segoe UI, sans-serif" font-size="24" font-weight="500">HTML &amp; Python</text>
+  </g>
+</svg>
