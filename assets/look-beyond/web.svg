@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="143" viewBox="0 0 480 143">
+<style>
+.en{font-family:Georgia,'Times New Roman',serif}.ko{font-family:'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif}.ui{font-family:system-ui,sans-serif}.base{fill:#f4faf9;stroke:#c9e0e0}.text{fill:#103740}.muted{fill:#35616b}.teal{fill:#006b77}.line{stroke:#27838d}.hair{stroke:#b0d4d8}.card{fill:#e6f3f3}.node{fill:#0b7886}
+@media(prefers-color-scheme:dark){.base{fill:#081d25;stroke:#225260}.text{fill:#e4f5f5}.muted{fill:#99c4cc}.teal{fill:#72d1d7}.line{stroke:#57b6c2}.hair{stroke:#265863}.card{fill:#102d37}.node{fill:#76d6dd}}
+</style>
+
+<rect x="1" y="1" width="478" height="141" rx="14" class="base"/><path d="M366 18h86v86h-86z" class="card" style="clip-path:inset(0 round 13px)"/><g class="line" fill="none" stroke-width="2" stroke-linecap="round"><path d="M399 47l-14 14 14 14m20-28 14 14-14 14m-7-38-6 48"/></g><text x="22" y="51" class="en text" font-size="29">16th_d02</text><text x="23" y="83" class="ko muted" font-size="16">웹 페이지 구현 실습</text><text x="23" y="116" class="ui teal" font-size="12" font-weight="650">HTML / CSS / JavaScript</text>
+</svg>
