@@ -71,7 +71,7 @@ const metrics = [
 const top = metrics.map(([label, value, caption], i) => {
   const x = 28 + i * 322;
   return rect(x, 142, 300, 108, 16, '#f1f5fa') +
-    text(x + 21, 170, label, 'eyebrow') + text(x + 21, 211, value.toLocaleString('en-US'), 'metric') +
+    text(x + 21, 170, label, 'eyebrow') + text(x + 21, 211, value.toLocaleString('en-US'), i === 1 ? 'metric accent' : 'metric') +
     text(x + 21, 232, caption, 'small');
 }).join('');
 
@@ -127,8 +127,8 @@ const snapshot = new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Seoul', date
 const svg = [
   '<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="776" viewBox="0 0 1000 776" role="img" aria-labelledby="title">',
   '<title id="title">' + escape(login) + ' GitHub insights</title>',
-  '<defs><linearGradient id="header"><stop stop-color="#e5f0fd"/><stop offset=".53" stop-color="#ffffff"/><stop offset="1" stop-color="#eef0fc"/></linearGradient></defs>',
-  '<style>text{font-family:system-ui,Segoe UI,sans-serif;fill:#18263b}.eyebrow{font-size:11px;font-weight:700;letter-spacing:2px;fill:#496383}.small{font-size:12px;fill:#526b89}.name{font-size:48px;font-weight:760;letter-spacing:-2px}.metric{font-size:36px;font-weight:740;fill:#1e62b9}.title{font-size:22px;font-weight:680}.stat{font-size:26px;font-weight:720;fill:#1e62b9}.row{font-size:13px;font-weight:620}</style>',
+  '<defs><linearGradient id="header"><stop stop-color="#e5f0fd"/><stop offset=".53" stop-color="#ffffff"/><stop offset="1" stop-color="#eee9fc"/></linearGradient></defs>',
+  '<style>text{font-family:system-ui,Segoe UI,sans-serif;fill:#18263b}.eyebrow{font-size:11px;font-weight:700;letter-spacing:2px;fill:#496383}.small{font-size:12px;fill:#526b89}.name{font-size:48px;font-weight:760;letter-spacing:-2px}.metric{font-size:36px;font-weight:740;fill:#1e62b9}.accent{fill:#6951c6}.title{font-size:22px;font-weight:680}.stat{font-size:26px;font-weight:720;fill:#1e62b9}.row{font-size:13px;font-weight:620}</style>',
   rect(1, 1, 998, 774, 25, '#fff'), rect(2, 2, 996, 126, 24, 'url(#header)'),
   '<path d="M2 102h996v26H2z" fill="url(#header)"/>',
   '<rect x="1" y="1" width="998" height="774" rx="25" fill="none" stroke="#d1dfef"/>',
