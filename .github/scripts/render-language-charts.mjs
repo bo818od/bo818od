@@ -52,7 +52,7 @@ for (const repo of repositories) {
   if (authored) increment(commits, lang, authored);
 }
 
-const palette = ['#007988', '#3779c0', '#795ab6', '#52afa2', '#b47c3e', '#79919b'];
+const palette = ['#006B77', '#3297A6', '#65B9C3', '#124957', '#98D3D9', '#527F88'];
 const esc = value => value.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;');
 function chart(title, subtitle, data) {
   const sorted = [...data].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
@@ -76,7 +76,7 @@ function chart(title, subtitle, data) {
     (100 * n / total).toFixed(1) + '%</text>').join('');
   return '<svg xmlns="http://www.w3.org/2000/svg" width="455" height="220" viewBox="0 0 455 220">' +
     '<title>' + esc(title) + '</title>' +
-    '<style>.panel{fill:#f4faf9;stroke:#c9e0e0}.track{stroke:#d9ebed}text{fill:#103740;font-family:system-ui,sans-serif}.head{font:24px Georgia,serif}.label{fill:#436875;font-size:11px}.legend{font-size:13px}.number{font-size:19px;font-weight:700}@media(prefers-color-scheme:dark){.panel{fill:#081d25;stroke:#225260}.track{stroke:#24444f}text{fill:#e4f5f5}.label{fill:#a0c2cc}}</style>' +
+    '<style>.panel{fill:#ffffff;stroke:#BCD9DD}.track{stroke:#d9ebed}text{fill:#005B68;font-family:system-ui,sans-serif}.head{font:24px Georgia,serif}.label{fill:#436875;font-size:11px}.legend{font-size:13px}.number{font-size:19px;font-weight:700}</style>' +
     '<rect x="1" y="1" width="453" height="218" rx="14" class="panel"/>' +
     '<text x="22" y="35" class="head">' + esc(title) + '</text>' +
     '<text x="22" y="57" class="label">' + esc(subtitle) + '</text>' +
