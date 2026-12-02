@@ -4,5 +4,5 @@
 @media(prefers-color-scheme:dark){.base{fill:#081d25;stroke:#225260}.text{fill:#e4f5f5}.muted{fill:#99c4cc}.teal{fill:#72d1d7}.line{stroke:#57b6c2}.hair{stroke:#265863}.card{fill:#102d37}.node{fill:#76d6dd}}
 </style>
 
-<rect x="1" y="1" width="978" height="64" rx="10" class="base"/><rect x="18" y="19" width="4" height="28" rx="2" class="node"/><text x="34" y="44" class="en text" font-size="31">GitHub Activity</text><text x="948" y="41" text-anchor="end" class="ko muted" font-size="16">기여 기록</text>
+<rect x="1" y="1" width="978" height="64" rx="10" class="base"/><rect x="18" y="19" width="4" height="28" rx="2" class="node"/><text x="34" y="44" class="en text" font-size="31">Programming Stats</text><text x="948" y="41" text-anchor="end" class="ko muted" font-size="16">개발 통계</text>
 </svg>
