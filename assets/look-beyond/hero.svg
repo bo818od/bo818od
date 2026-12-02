@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="980" height="284" viewBox="0 0 980 284">
 <style>
-.en{font-family:Georgia,'Times New Roman',serif}.ko{font-family:'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif}.ui{font-family:system-ui,sans-serif}.base{fill:#f4faf9;stroke:#c9e0e0}.text{fill:#103740}.muted{fill:#35616b}.teal{fill:#006b77}.line{stroke:#27838d}.hair{stroke:#b0d4d8}.card{fill:#e6f3f3}.node{fill:#0b7886}
-@media(prefers-color-scheme:dark){.base{fill:#081d25;stroke:#225260}.text{fill:#e4f5f5}.muted{fill:#99c4cc}.teal{fill:#72d1d7}.line{stroke:#57b6c2}.hair{stroke:#265863}.card{fill:#102d37}.node{fill:#76d6dd}}
+.en{font-family:Georgia,'Times New Roman',serif}.ko{font-family:'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif}.ui{font-family:system-ui,sans-serif}.base{fill:#ffffff;stroke:#BCD9DD}.text{fill:#005B68}.muted{fill:#35616b}.teal{fill:#006b77}.line{stroke:#27838d}.hair{stroke:#b0d4d8}.card{fill:#EDF7F8}.node{fill:#0b7886}
+
 </style>
 
-<defs><clipPath id="frame"><rect x="1" y="1" width="978" height="282" rx="20"/></clipPath><radialGradient id="wash"><stop stop-color="#168e9f" stop-opacity=".28"/><stop offset="1" stop-color="#168e9f" stop-opacity="0"/></radialGradient></defs>
+<defs><clipPath id="frame"><rect x="1" y="1" width="978" height="282" rx="20"/></clipPath><radialGradient id="wash"><stop stop-color="#168e9f" stop-opacity=".22"/><stop offset="1" stop-color="#168e9f" stop-opacity="0"/></radialGradient></defs>
 <rect class="base" x="1" y="1" width="978" height="282" rx="20"/>
 <g clip-path="url(#frame)">
 <ellipse cx="788" cy="153" rx="286" ry="200" fill="url(#wash)"/>
@@ -14,6 +14,6 @@
 <path d="M32 251h916" class="hair" fill="none"/>
 </g>
 <text x="55" y="65" class="ui teal" font-size="17" font-weight="650" letter-spacing="2">@bo818od</text>
-<text x="50" y="152" class="en text" font-size="79" letter-spacing="-2.5">Look Beyond</text>
+<text x="50" y="152" class="en teal" font-size="79" letter-spacing="-2.5">Look Beyond</text>
 <text x="56" y="198" class="ko muted" font-size="22" font-weight="550">파이썬과 웹 개발을 공부하는 기록</text>
 </svg>
