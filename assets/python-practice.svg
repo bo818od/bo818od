@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 146" width="460" height="146">
+<style>
+.panel{fill:#f0f7ff;stroke:#cfE2fb}.ink{fill:#10294c}.muted{fill:#345d89}.blue{stroke:#2775c9}.orbit{stroke:#8db9ee}.dot{fill:#3282dc}.chip{fill:#deeeff}
+@media(prefers-color-scheme:dark){.panel{fill:#11223b;stroke:#29486c}.ink{fill:#e8f3ff}.muted{fill:#aed0f7}.blue{stroke:#77baff}.orbit{stroke:#4d80b5}.dot{fill:#8bc6ff}.chip{fill:#1e3d62}}
+</style>
+<rect class="panel" x="1" y="1" width="458" height="144" rx="23"/>
+<g font-family="system-ui, Segoe UI, sans-serif"><rect class="chip" x="23" y="24" width="41" height="41" rx="12"/><path class="blue" d="M37 35v14a5 5 0 0 0 5 5h8m-4-20 4 4-4 4m-8-4h12" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text class="ink" x="24" y="98" font-size="26" font-weight="700">SSAFYPYTHON</text><text class="muted" x="25" y="123" font-size="16">Python 실습 자료 · Fork</text>
+<path class="blue" d="M397 49h26m-9-9 9 9-9 9" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+</svg>
