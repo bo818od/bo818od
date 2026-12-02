@@ -4,14 +4,14 @@
 
 </style>
 
-<defs><clipPath id="frame"><rect x="1" y="1" width="978" height="282" rx="20"/></clipPath><radialGradient id="wash"><stop stop-color="#168e9f" stop-opacity=".22"/><stop offset="1" stop-color="#168e9f" stop-opacity="0"/></radialGradient></defs>
+<defs><clipPath id="frame"><rect x="1" y="1" width="978" height="282" rx="20"/></clipPath><linearGradient id="wash" x1="100%" y1="0%" x2="0%" y2="0%"><stop offset="0" stop-color="#006B77"/><stop offset=".18" stop-color="#40929E"/><stop offset=".38" stop-color="#B4D7DC"/><stop offset=".56" stop-color="#FFFFFF"/><stop offset="1" stop-color="#FFFFFF"/></linearGradient></defs>
 <rect class="base" x="1" y="1" width="978" height="282" rx="20"/>
 <g clip-path="url(#frame)">
-<ellipse cx="788" cy="153" rx="286" ry="200" fill="url(#wash)"/>
-<g fill="none" class="hair"><ellipse cx="778" cy="145" rx="49" ry="26" transform="rotate(-23 778 145)"/><ellipse cx="778" cy="145" rx="70" ry="41" transform="rotate(-23 778 145)"/><ellipse cx="778" cy="145" rx="91" ry="56" transform="rotate(-23 778 145)"/><ellipse cx="778" cy="145" rx="112" ry="71" transform="rotate(-23 778 145)"/><ellipse cx="778" cy="145" rx="133" ry="86" transform="rotate(-23 778 145)"/><ellipse cx="778" cy="145" rx="154" ry="101" transform="rotate(-23 778 145)"/><ellipse cx="778" cy="145" rx="175" ry="116" transform="rotate(-23 778 145)"/><path d="M580 145h394M778 4v280" stroke-dasharray="2 5"/></g>
-<path d="M660 209 Q727 195 760 130 T875 69" class="line" stroke-width="2" fill="none"/>
-<circle cx="659" cy="209" r="4" class="node"/><circle cx="760" cy="130" r="4" class="node"/><path d="M875 57v24m-12-12h24" class="line" stroke-width="1.5"/><circle cx="875" cy="69" r="4" class="node"/>
-<path d="M32 251h916" class="hair" fill="none"/>
+<rect width="980" height="284" fill="url(#wash)"/>
+<g fill="none" stroke="#FFFFFF" stroke-opacity=".38"><ellipse cx="778" cy="145" rx="49" ry="26" transform="rotate(-23 778 145)"/><ellipse cx="778" cy="145" rx="70" ry="41" transform="rotate(-23 778 145)"/><ellipse cx="778" cy="145" rx="91" ry="56" transform="rotate(-23 778 145)"/><ellipse cx="778" cy="145" rx="112" ry="71" transform="rotate(-23 778 145)"/><ellipse cx="778" cy="145" rx="133" ry="86" transform="rotate(-23 778 145)"/><ellipse cx="778" cy="145" rx="154" ry="101" transform="rotate(-23 778 145)"/><ellipse cx="778" cy="145" rx="175" ry="116" transform="rotate(-23 778 145)"/><path d="M580 145h394M778 4v280" stroke-dasharray="2 5"/></g>
+<g><path d="M660 209 Q727 195 760 130 T875 69" stroke="#FFFFFF" stroke-width="2" fill="none"/>
+<circle cx="659" cy="209" r="4" fill="#FFFFFF"/><circle cx="760" cy="130" r="4" fill="#FFFFFF"/><path d="M875 57v24m-12-12h24" stroke="#FFFFFF" stroke-width="1.5"/><circle cx="875" cy="69" r="4" fill="#FFFFFF"/>
+</g><path d="M32 251h916" class="hair" fill="none"/>
 </g>
 <text x="55" y="65" class="ui teal" font-size="17" font-weight="650" letter-spacing="2">@bo818od</text>
 <text x="50" y="152" class="en teal" font-size="79" letter-spacing="-2.5">Look Beyond</text>
