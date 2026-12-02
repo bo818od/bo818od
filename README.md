@@ -1,4 +1,4 @@
-<img src="./assets/look-beyond/hero.svg?v=4" width="100%" alt="Look Beyond · @bo818od · 파이썬과 웹 개발을 공부하는 기록">
+<img src="./assets/look-beyond/hero.svg?v=5" width="100%" alt="Look Beyond · @bo818od · 파이썬과 웹 개발을 공부하는 기록">
 
 <p align="center">
   <a href="https://blog.naver.com/bo818od/"><img src="https://img.shields.io/badge/Naver%20Blog-006B77?style=flat-square" alt="Naver Blog"></a>
@@ -12,13 +12,13 @@
 <img src="./assets/look-beyond/projects.svg?v=4" width="100%" alt="Featured Projects · 실습 프로젝트">
 
 <p>
-  <a href="https://github.com/bo818od/16th_d02"><img src="./assets/look-beyond/web.svg?v=4" width="49%" alt="16th_d02 · HTML, CSS, JavaScript 웹 페이지 구현 실습"></a>
-  <a href="https://github.com/bo818od/SSAFYPYTHON"><img src="./assets/look-beyond/python.svg?v=4" width="49%" alt="SSAFYPYTHON · 파이썬 실습 자료 포크"></a>
+  <a href="https://github.com/bo818od/16th_d02"><img src="./assets/look-beyond/web.svg?v=5" width="49%" alt="16th_d02 · HTML, CSS, JavaScript 웹 페이지 구현 실습"></a>
+  <a href="https://github.com/bo818od/SSAFYPYTHON"><img src="./assets/look-beyond/python.svg?v=5" width="49%" alt="SSAFYPYTHON · 파이썬 실습 자료 포크"></a>
 </p>
 
 <img src="./assets/look-beyond/stack.svg?v=4" width="100%" alt="Tech Stack · 기술 스택">
 
-<img src="./assets/look-beyond/stack-grid.svg?v=4" width="100%" alt="프로그래밍 언어 Python, JavaScript · 웹 마크업 및 스타일링 HTML, CSS">
+<img src="./assets/look-beyond/stack-grid.svg?v=5" width="100%" alt="프로그래밍 언어 Python, JavaScript · 웹 마크업 및 스타일링 HTML, CSS">
 
 <img src="./assets/look-beyond/activity.svg?v=4" width="100%" alt="Programming Stats · 개발 통계">
 
@@ -29,4 +29,4 @@
 
 <img src="./assets/contribution-snake.svg?v=3" width="100%" alt="피콕블루 뱀이 GitHub 기여 달력을 지나가는 애니메이션">
 
-<img src="./assets/look-beyond/stats-footer.svg?v=4" width="100%" alt="Thanks for visiting · bo818od">
+<img src="./assets/look-beyond/stats-footer.svg?v=5" width="100%" alt="Thanks for visiting · bo818od">
