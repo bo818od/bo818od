@@ -20,10 +20,20 @@
 
 <img src="./assets/look-beyond/stack-grid.svg" width="100%" alt="프로그래밍 언어 Python, JavaScript · 웹 마크업 및 스타일링 HTML, CSS">
 
-<img src="./assets/look-beyond/activity.svg" width="100%" alt="GitHub Activity · 기여 기록">
+<img src="./assets/look-beyond/activity.svg?v=2" width="100%" alt="Programming Stats · 개발 통계">
 
 <p align="center">
-  <a href="https://github.com/bo818od#contribution-activity">
-    <img src="https://streak-stats.demolab.com/?user=bo818od&amp;hide_border=true&amp;theme=transparent&amp;ring=007C89&amp;fire=007C89&amp;currStreakLabel=007C89&amp;currStreakNum=007C89&amp;sideNums=417580&amp;sideLabels=417580&amp;dates=5B7480" width="72%" alt="bo818od의 기여 수와 연속 활동 기록">
-  </a>
+  <img src="./assets/look-beyond/languages-by-commit.svg" width="48%" alt="Top Languages by Commit · 커밋 기준 언어 비중">
+  <img src="./assets/look-beyond/languages-by-repo.svg" width="48%" alt="Top Languages by Repo · 공개 저장소 기준 언어 비중">
 </p>
+
+<p align="center">
+  <a href="https://codemaru.bnbong.com/"><img src="https://codemaru.bnbong.com/api/card.svg?github=bo818od&amp;theme=dark" width="76%" alt="보유한 공개 GitHub 활동으로 생성한 Codemaru 카드"></a>
+</p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/contribution-snake-dark.svg?v=3">
+  <img src="./assets/contribution-snake.svg?v=3" width="100%" alt="피콕블루 뱀이 GitHub 기여 달력을 지나가는 애니메이션">
+</picture>
+
+<img src="./assets/look-beyond/stats-footer.svg" width="100%" alt="Thanks for visiting · bo818od">
