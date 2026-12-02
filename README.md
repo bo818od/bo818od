@@ -1,10 +1,14 @@
 <img src="./assets/blue-black/blue-light.svg" width="100%" alt="bo818od · Python and Web Development">
 
+<p align="center">
+  <a href="https://blog.naver.com/bo818od/"><img src="https://img.shields.io/badge/Naver%20Blog-245A9B?style=flat-square&amp;logo=naver&amp;logoColor=white" alt="Naver Blog"></a>
+  <a href="https://instagram.com/bo818od"><img src="https://img.shields.io/badge/Instagram-1D4170?style=flat-square&amp;logo=instagram&amp;logoColor=white" alt="Instagram"></a>
+  <a href="mailto:bokyeong818@gmail.com"><img src="https://img.shields.io/badge/Gmail-111827?style=flat-square&amp;logo=gmail&amp;logoColor=white" alt="Gmail"></a>
+</p>
+
 > 배운 것을, 한 줄씩.
 
 Python과 웹 개발을 공부하며 실습한 코드를 기록하고 있어요.
-
-[Naver Blog](https://blog.naver.com/bo818od/) · [Instagram](https://instagram.com/bo818od) · [Gmail](mailto:bokyeong818@gmail.com)
 
 ## 실습 기록
 
