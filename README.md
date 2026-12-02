@@ -1,9 +1,9 @@
-<img src="./assets/blue-black/blue-light.svg" width="100%" alt="bo818od · Python and Web Development">
+<img src="./assets/blue-black/blue-light.svg?v=2" width="100%" alt="bo818od · Python and Web Development">
 
 <p align="center">
-  <a href="https://blog.naver.com/bo818od/"><img src="https://img.shields.io/badge/Naver%20Blog-245A9B?style=flat-square&amp;logo=naver&amp;logoColor=white" alt="Naver Blog"></a>
-  <a href="https://instagram.com/bo818od"><img src="https://img.shields.io/badge/Instagram-1D4170?style=flat-square&amp;logo=instagram&amp;logoColor=white" alt="Instagram"></a>
-  <a href="mailto:bokyeong818@gmail.com"><img src="https://img.shields.io/badge/Gmail-111827?style=flat-square&amp;logo=gmail&amp;logoColor=white" alt="Gmail"></a>
+  <a href="https://blog.naver.com/bo818od/"><img src="https://img.shields.io/badge/Naver%20Blog-03C75A?style=flat-square&amp;logo=naver&amp;logoColor=white" alt="Naver Blog"></a>
+  <a href="https://instagram.com/bo818od"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&amp;logo=instagram&amp;logoColor=white" alt="Instagram"></a>
+  <a href="mailto:bokyeong818@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=flat-square&amp;logo=gmail&amp;logoColor=white" alt="Gmail"></a>
 </p>
 
 > 배운 것을, 한 줄씩.
@@ -25,13 +25,10 @@ Python과 웹 개발을 공부하며 실습한 코드를 기록하고 있어요.
 
 <img src="./assets/skills-web.svg" width="138" alt="HTML, CSS">
 
-<h3>🌱 3D Isometric Contribution Grass</h3>
+<h3>🌱 GitHub Insights</h3>
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-rainbow.svg">
-    <img src="./profile-3d-contrib/profile-gitblock.svg" width="100%" alt="bo818od의 최근 1년 GitHub 기여 기록을 보여 주는 3D 잔디">
-  </picture>
+<p>
+  <img src="./assets/github-insights.svg" width="100%" alt="bo818od의 PR·병합·이슈 통계, 3D 기여 달력과 공개 저장소 언어 비중">
 </p>
 
 <p align="center">
