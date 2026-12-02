@@ -5,6 +5,7 @@ on:
     paths:
       - .github/workflows/profile-graphics.yml
       - .github/scripts/render-language-charts.mjs
+      - .github/scripts/render-insights.mjs
   schedule:
     - cron: '23 18 * * *'
   workflow_dispatch:
@@ -26,6 +27,11 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: ${{ github.repository_owner }}
+      - name: Generate the contribution skyline
+        run: node .github/scripts/render-insights.mjs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
       - name: Generate contribution snake
         uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3
         env:
@@ -39,7 +45,7 @@ jobs:
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add -- assets/look-beyond/languages-by-commit.svg assets/look-beyond/languages-by-repo.svg assets/contribution-snake.svg assets/contribution-snake-dark.svg
+          git add -- assets/look-beyond/contribution-skyline.svg assets/look-beyond/languages-by-commit.svg assets/look-beyond/languages-by-repo.svg assets/contribution-snake.svg assets/contribution-snake-dark.svg
           if git diff --cached --quiet; then
             exit 0
           fi
