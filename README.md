@@ -1,3 +1,23 @@
+## 🛠️ Skills
+
+**프로그래밍 언어**
+
+<table>
+  <tr>
+    <td width="86" align="center"><img width="40" height="40" src="https://skillicons.dev/icons?i=python&amp;theme=light" alt="Python 아이콘"><br><sub>Python</sub></td>
+    <td width="86" align="center"><img width="40" height="40" src="https://skillicons.dev/icons?i=js&amp;theme=light" alt="JavaScript 아이콘"><br><sub>JavaScript</sub></td>
+  </tr>
+</table>
+
+**웹 마크업 및 스타일링**
+
+<table>
+  <tr>
+    <td width="86" align="center"><img width="40" height="40" src="https://skillicons.dev/icons?i=html&amp;theme=light" alt="HTML 아이콘"><br><sub>HTML</sub></td>
+    <td width="86" align="center"><img width="40" height="40" src="https://skillicons.dev/icons?i=css&amp;theme=light" alt="CSS 아이콘"><br><sub>CSS</sub></td>
+  </tr>
+</table>
+
 <h3 align="center">🌱 3D Isometric Contribution Grass</h3>
 
 <p align="center">
