@@ -8,7 +8,7 @@
 
 <img src="./assets/skills-web.svg" width="138" alt="HTML, CSS">
 
-<h3 align="center">🌱 3D Isometric Contribution Grass</h3>
+<h3>🌱 3D Isometric Contribution Grass</h3>
 
 <p align="center">
   <picture>
