@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="128" viewBox="0 0 980 128">
+<style>
+.en{font-family:Georgia,'Times New Roman',serif}.ko{font-family:'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif}.ui{font-family:system-ui,sans-serif}.base{fill:#f4faf9;stroke:#c9e0e0}.text{fill:#103740}.muted{fill:#35616b}.teal{fill:#006b77}.line{stroke:#27838d}.hair{stroke:#b0d4d8}.card{fill:#e6f3f3}.node{fill:#0b7886}
+@media(prefers-color-scheme:dark){.base{fill:#081d25;stroke:#225260}.text{fill:#e4f5f5}.muted{fill:#99c4cc}.teal{fill:#72d1d7}.line{stroke:#57b6c2}.hair{stroke:#265863}.card{fill:#102d37}.node{fill:#76d6dd}}
+</style>
+
+<rect x="1" y="1" width="978" height="126" rx="12" class="base"/><path d="M490 19v90" class="hair"/><text x="25" y="39" class="ko muted" font-size="16">프로그래밍 언어</text><text x="515" y="39" class="ko muted" font-size="16">웹 마크업 및 스타일링</text><rect x="25" y="57" width="101" height="40" rx="9" class="card"/><text x="75.5" y="83" text-anchor="middle" class="ui teal" font-size="16" font-weight="650">Python</text><rect x="137" y="57" width="131" height="40" rx="9" class="card"/><text x="202.5" y="83" text-anchor="middle" class="ui teal" font-size="16" font-weight="650">JavaScript</text><rect x="515" y="57" width="99" height="40" rx="9" class="card"/><text x="564.5" y="83" text-anchor="middle" class="ui teal" font-size="16" font-weight="650">HTML</text><rect x="625" y="57" width="88" height="40" rx="9" class="card"/><text x="669" y="83" text-anchor="middle" class="ui teal" font-size="16" font-weight="650">CSS</text>
+</svg>
