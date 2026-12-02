@@ -58,10 +58,10 @@ const sorted = [...sizes].sort((a, b) => b[1] - a[1]);
 const bytes = sorted.reduce((sum, [, size]) => sum + size, 0);
 const displayed = sorted.slice(0, 4);
 if (sorted.length > 4) displayed.push(['Other', sorted.slice(4).reduce((sum, [, n]) => sum + n, 0)]);
-const colors = ['#356fda', '#7253cf', '#21a9c6', '#c27e36', '#728098'];
+const colors = ['#006B77', '#358EAB', '#5AB5C2', '#174C70', '#6E8590'];
 const escape = value => String(value).replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;');
 const text = (x, y, value, cls, extra = '') => '<text x="' + x + '" y="' + y + '" class="' + cls + '" ' + extra + '>' + escape(value) + '</text>';
-const rect = (x, y, w, h, r, fill) => '<rect x="' + x + '" y="' + y + '" width="' + w + '" height="' + h + '" rx="' + r + '" fill="' + fill + '"/>';
+const rect = (x, y, w, h, r, fill, stroke = 'none') => '<rect x="' + x + '" y="' + y + '" width="' + w + '" height="' + h + '" rx="' + r + '" fill="' + fill + '" stroke="' + stroke + '"/>';
 const polygon = (points, fill) => '<polygon points="' + points.map(point => point.join(',')).join(' ') + '" fill="' + fill + '"/>';
 const metrics = [
   ['PULL REQUESTS', data.prs.issueCount, 'Authored across public repositories'],
@@ -70,17 +70,17 @@ const metrics = [
 ];
 const top = metrics.map(([label, value, caption], i) => {
   const x = 28 + i * 322;
-  return rect(x, 142, 300, 108, 16, '#f1f5fa') +
+  return rect(x, 142, 300, 108, 16, '#FFFFFF', '#D1E2E8') +
     text(x + 21, 170, label, 'eyebrow') + text(x + 21, 211, value.toLocaleString('en-US'), i === 1 ? 'metric accent' : 'metric') +
     text(x + 21, 232, caption, 'small');
 }).join('');
 
 const levels = [
-  ['#e3ebf5', '#d7e2ef', '#dce6f2'],
-  ['#b5d8ff', '#8bb8ed', '#9bc5f5'],
-  ['#76b5ff', '#4689d8', '#559ce8'],
-  ['#478fec', '#215caf', '#2b70c9'],
-  ['#236bda', '#153e87', '#1952a7'],
+  ['#EDF3F6', '#DCE5EB', '#E5EDF2'],
+  ['#BCDFE4', '#8ABBC5', '#9CCBD3'],
+  ['#76BBC8', '#3A879A', '#539FB1'],
+  ['#2F8A9F', '#185E72', '#23758B'],
+  ['#006B77', '#003D49', '#005464'],
 ];
 const skyline = weeks.flatMap((week, w) => week.contributionDays.map(day => {
   const weekday = new Date(day.date + 'T00:00:00Z').getUTCDay();
@@ -127,23 +127,23 @@ const snapshot = new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Seoul', date
 const svg = [
   '<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="776" viewBox="0 0 1000 776" role="img" aria-labelledby="title">',
   '<title id="title">' + escape(login) + ' GitHub insights</title>',
-  '<defs><linearGradient id="header"><stop stop-color="#e5f0fd"/><stop offset=".53" stop-color="#ffffff"/><stop offset="1" stop-color="#eee9fc"/></linearGradient></defs>',
-  '<style>text{font-family:system-ui,Segoe UI,sans-serif;fill:#18263b}.eyebrow{font-size:11px;font-weight:700;letter-spacing:2px;fill:#496383}.small{font-size:12px;fill:#526b89}.name{font-size:48px;font-weight:760;letter-spacing:-2px}.metric{font-size:36px;font-weight:740;fill:#1e62b9}.accent{fill:#6951c6}.title{font-size:22px;font-weight:680}.stat{font-size:26px;font-weight:720;fill:#1e62b9}.row{font-size:13px;font-weight:620}</style>',
+  '<defs><linearGradient id="header"><stop offset=".45" stop-color="#FFFFFF"/><stop offset="1" stop-color="#CEE8EC"/></linearGradient></defs>',
+  '<style>text{font-family:system-ui,Segoe UI,sans-serif;fill:#18263b}.eyebrow{font-size:11px;font-weight:700;letter-spacing:2px;fill:#496383}.small{font-size:12px;fill:#526b89}.name{font:48px Georgia,serif;letter-spacing:-1.5px;fill:#005B68}.metric{font-size:36px;font-weight:740;fill:#006B77}.accent{fill:#187F93}.title{font-size:22px;font-weight:680}.stat{font-size:26px;font-weight:720;fill:#006B77}.row{font-size:13px;font-weight:620}</style>',
   rect(1, 1, 998, 774, 25, '#fff'), rect(2, 2, 996, 126, 24, 'url(#header)'),
   '<path d="M2 102h996v26H2z" fill="url(#header)"/>',
   '<rect x="1" y="1" width="998" height="774" rx="25" fill="none" stroke="#d1dfef"/>',
   text(34, 44, 'GITHUB INSIGHTS', 'eyebrow'), text(32, 97, login + '.', 'name'),
-  text(350, 92, 'Code, contributions & language activity', 'small'),
-  top, rect(28, 267, 585, 440, 18, '#f1f5fa'), rect(628, 267, 344, 440, 18, '#f1f5fa'),
+  text(280, 92, 'Code, contributions & language activity', 'small'),
+  top, rect(28, 267, 585, 440, 18, '#FFFFFF', '#D1E2E8'), rect(628, 267, 344, 440, 18, '#FFFFFF', '#D1E2E8'),
   text(52, 306, 'Contribution skyline', 'title'), text(52, 328, 'Past 12 months · one column per day', 'small'),
   skyline, text(52, 591, 'Less', 'small'),
   levels.map(([color], i) => rect(87 + i * 16, 581, 11, 11, 2, color)).join(''), text(177, 591, 'More', 'small'),
   '<path d="M52 614h537" stroke="#d7e3f2"/>', footer,
   text(654, 306, 'Language mix', 'title'), text(654, 328, 'By code size in owned public repositories', 'small'),
   '<circle cx="798" cy="414" r="68" fill="none" stroke="#dce7f4" stroke-width="19"/>', donut,
-  text(798, 419, sizes.size, 'metric', 'text-anchor="middle"'), text(798, 440, 'languages', 'small', 'text-anchor="middle"'),
+  text(798, 419, sizes.size, 'metric', 'text-anchor="middle"'), text(798, 440, sizes.size === 1 ? 'language' : 'languages', 'small', 'text-anchor="middle"'),
   languageRows, text(34, 747, 'PUBLIC GITHUB DATA', 'eyebrow'),
   text(964, 747, 'SNAPSHOT ' + snapshot + ' KST', 'small', 'text-anchor="end"'), '</svg>',
 ].join('\n');
 
-writeFileSync('assets/github-insights.svg', svg + '\n');
+writeFileSync('assets/look-beyond/contribution-skyline.svg', svg + '\n');
