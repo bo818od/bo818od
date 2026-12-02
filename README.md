@@ -27,6 +27,8 @@
   <img src="./assets/look-beyond/languages-by-repo.svg?v=4" width="48%" alt="Top Languages by Repo · 공개 저장소 기준 언어 비중">
 </p>
 
+<img src="./assets/look-beyond/contribution-skyline.svg" width="100%" alt="bo818od의 최근 1년 3D 기여 잔디, PR·이슈 통계와 공개 저장소 언어 비중">
+
 <img src="./assets/contribution-snake.svg?v=3" width="100%" alt="피콕블루 뱀이 GitHub 기여 달력을 지나가는 애니메이션">
 
 <img src="./assets/look-beyond/stats-footer.svg?v=5" width="100%" alt="Thanks for visiting · bo818od">
