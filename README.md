@@ -1,6 +1,6 @@
 <img src="https://raw.githubusercontent.com/bo818od/bo818od/0d7cf7e4a33d1ac886427a845790ddc80b98a47f/assets/look-beyond/hero.svg" width="100%" alt="Look Beyond · @bo818od · 공간을 만들고, 데이터에 길을 내는 웹 개발">
 
-<br>
+<br><br>
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/bo818od/bo818od/b8bc2a1fb8f1bcdb48234ecfb7cf8b42480fa327/assets/look-beyond/name.svg" width="100%" alt="김보경 · Kim Bokyeong">
