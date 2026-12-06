@@ -16,15 +16,6 @@
 
 <br>
 
-<img src="https://raw.githubusercontent.com/bo818od/bo818od/47f626ea2f95c0ed6ef0289b61cc604ec0235c36/assets/look-beyond/projects.svg" width="100%" alt="Featured Projects · 대표 프로젝트">
-
-| 프로젝트 | 만든 것 | 미리보기 |
-| :--- | :--- | :---: |
-| 📚 [**BOOK:plan**](https://github.com/bo818od/book-planner) | 목표 날짜에 맞춰 하루 분량을 계산하고, 달력에 진도를 기록하는 3D 독서 플래너 | [서재 화면](https://github.com/bo818od/book-planner/blob/main/assets/study/reading-room.webp) |
-| ⚾ [**Allkbo**](https://github.com/bo818od/all-kbo) | KBO 선수 기록과 수상 이력을 탐색하고, 기록 조건으로 야구 빙고를 푸는 앱 | [빙고 화면](https://github.com/bo818od/all-kbo/blob/main/streamlit_lab/docs/screenshots/04_hard_bingo.png) |
-
-<br>
-
 <img src="https://raw.githubusercontent.com/bo818od/bo818od/d4ba0ed9cd5d049285ac82fe6ee335c725ce6a91/assets/look-beyond/stack.svg" width="100%" alt="Tech Stack · 기술 스택">
 
 <h4 align="center">🎨 프론트엔드</h4>
@@ -60,6 +51,15 @@
   <img src="https://img.shields.io/badge/SketchUp-005F9E?style=for-the-badge&amp;logo=sketchup&amp;logoColor=white" alt="SketchUp">
   <img src="https://img.shields.io/badge/Twinmotion-263645?style=for-the-badge" alt="Twinmotion">
 </p>
+
+<br>
+
+<img src="https://raw.githubusercontent.com/bo818od/bo818od/47f626ea2f95c0ed6ef0289b61cc604ec0235c36/assets/look-beyond/projects.svg" width="100%" alt="Featured Projects · 대표 프로젝트">
+
+| 프로젝트 | 만든 것 | 미리보기 |
+| :--- | :--- | :---: |
+| 📚 [**BOOK:plan**](https://github.com/bo818od/book-planner) | 목표 날짜에 맞춰 하루 분량을 계산하고, 달력에 진도를 기록하는 3D 독서 플래너 | [서재 화면](https://github.com/bo818od/book-planner/blob/main/assets/study/reading-room.webp) |
+| ⚾ [**Allkbo**](https://github.com/bo818od/all-kbo) | KBO 선수 기록과 수상 이력을 탐색하고, 기록 조건으로 야구 빙고를 푸는 앱 | [빙고 화면](https://github.com/bo818od/all-kbo/blob/main/streamlit_lab/docs/screenshots/04_hard_bingo.png) |
 
 <br>
 
