@@ -19,13 +19,39 @@
 
 <img src="./assets/look-beyond/stack.svg?v=4" width="100%" alt="Tech Stack · 기술 스택">
 
-### Skills
+<h4 align="center">프론트엔드</h4>
+<p align="center">
+  <img src="https://img.shields.io/badge/HTML5-A83A22?style=for-the-badge&amp;logo=html5&amp;logoColor=white" alt="HTML5">
+  <img src="https://img.shields.io/badge/CSS3-1756A9?style=for-the-badge&amp;logo=css&amp;logoColor=white" alt="CSS3">
+  <img src="https://img.shields.io/badge/JavaScript-806113?style=for-the-badge&amp;logo=javascript&amp;logoColor=white" alt="JavaScript">
+  <img src="https://img.shields.io/badge/Three.js-234855?style=for-the-badge&amp;logo=threedotjs&amp;logoColor=white" alt="Three.js">
+</p>
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=161616&labelColor=F7DF1E) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square)
+<h4 align="center">백엔드 · 데이터베이스</h4>
+<p align="center">
+  <img src="https://img.shields.io/badge/FastAPI-007B70?style=for-the-badge&amp;logo=fastapi&amp;logoColor=white" alt="FastAPI">
+  <img src="https://img.shields.io/badge/SQLite-22536D?style=for-the-badge&amp;logo=sqlite&amp;logoColor=white" alt="SQLite">
+</p>
 
-### Tools
+<h4 align="center">AI · 데이터</h4>
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-285580?style=for-the-badge&amp;logo=python&amp;logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/LangGraph-41467C?style=for-the-badge&amp;logo=langgraph&amp;logoColor=white" alt="LangGraph">
+  <img src="https://img.shields.io/badge/Chroma-64417B?style=for-the-badge" alt="Chroma">
+  <img src="https://img.shields.io/badge/Streamlit-A22C49?style=for-the-badge&amp;logo=streamlit&amp;logoColor=white" alt="Streamlit">
+  <img src="https://img.shields.io/badge/scikit--learn-98490A?style=for-the-badge&amp;logo=scikitlearn&amp;logoColor=white" alt="scikit-learn">
+</p>
 
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![Adobe](https://img.shields.io/badge/Adobe-DA1F26?style=flat-square) ![Figma](https://img.shields.io/badge/Figma-242424?style=flat-square&logo=figma&logoColor=white) ![CAD](https://img.shields.io/badge/CAD-006B77?style=flat-square) ![Blender](https://img.shields.io/badge/Blender-B74B00?style=flat-square&logo=blender&logoColor=white) ![SketchUp](https://img.shields.io/badge/SketchUp-005F9E?style=flat-square&logo=sketchup&logoColor=white) ![Twinmotion](https://img.shields.io/badge/Twinmotion-263645?style=flat-square)
+<h4 align="center">Tools</h4>
+<p align="center">
+  <img src="https://img.shields.io/badge/Git-B93526?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="Git">
+  <img src="https://img.shields.io/badge/Adobe-B81C23?style=for-the-badge" alt="Adobe">
+  <img src="https://img.shields.io/badge/Figma-242424?style=for-the-badge&amp;logo=figma&amp;logoColor=white" alt="Figma">
+  <img src="https://img.shields.io/badge/CAD-006B77?style=for-the-badge" alt="CAD">
+  <img src="https://img.shields.io/badge/Blender-A7470B?style=for-the-badge&amp;logo=blender&amp;logoColor=white" alt="Blender">
+  <img src="https://img.shields.io/badge/SketchUp-005F9E?style=for-the-badge&amp;logo=sketchup&amp;logoColor=white" alt="SketchUp">
+  <img src="https://img.shields.io/badge/Twinmotion-263645?style=for-the-badge" alt="Twinmotion">
+</p>
 
 <img src="./assets/look-beyond/activity.svg?v=4" width="100%" alt="Programming Stats · 개발 통계">
 
