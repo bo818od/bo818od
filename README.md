@@ -6,18 +6,24 @@
   <a href="mailto:bokyeong818@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=flat-square&amp;logo=gmail&amp;logoColor=white" alt="Gmail"></a>
 </p>
 
-<img src="https://raw.githubusercontent.com/bo818od/bo818od/96803132c83ccf112ab84bd3b65cfe922d778550/assets/look-beyond/about.svg" width="100%" alt="About Me · 소개">
+<br>
+
+<img src="https://raw.githubusercontent.com/bo818od/bo818od/4f6d1cff045a3b0c89307f5e7dd033814ac38379/assets/look-beyond/about.svg" width="100%" alt="About Me · 소개">
 
 ✨ 3D 공간과 데이터를 웹에서 직접 탐색할 수 있는 화면을 만들어요. Three.js로 구현한 3D 서재와 Python·Streamlit 기반의 KBO 기록 탐색 앱을 아래에서 볼 수 있어요.
 
-<img src="https://raw.githubusercontent.com/bo818od/bo818od/f3bfd70ba64093a5347601a8be79ed1b14d7b268/assets/look-beyond/projects.svg" width="100%" alt="Featured Projects · 대표 프로젝트">
+<br>
+
+<img src="https://raw.githubusercontent.com/bo818od/bo818od/47f626ea2f95c0ed6ef0289b61cc604ec0235c36/assets/look-beyond/projects.svg" width="100%" alt="Featured Projects · 대표 프로젝트">
 
 | 프로젝트 | 만든 것 | 미리보기 |
 | :--- | :--- | :---: |
 | 📚 [**BOOK:plan**](https://github.com/bo818od/book-planner) | 목표 날짜에 맞춰 하루 분량을 계산하고, 달력에 진도를 기록하는 3D 독서 플래너 | [서재 화면](https://github.com/bo818od/book-planner/blob/main/assets/study/reading-room.webp) |
 | ⚾ [**Allkbo**](https://github.com/bo818od/all-kbo) | KBO 선수 기록과 수상 이력을 탐색하고, 기록 조건으로 야구 빙고를 푸는 앱 | [빙고 화면](https://github.com/bo818od/all-kbo/blob/main/streamlit_lab/docs/screenshots/04_hard_bingo.png) |
 
-<img src="https://raw.githubusercontent.com/bo818od/bo818od/535ad0770d8c3451357aceaf64de1b980e9cff56/assets/look-beyond/stack.svg" width="100%" alt="Tech Stack · 기술 스택">
+<br>
+
+<img src="https://raw.githubusercontent.com/bo818od/bo818od/d4ba0ed9cd5d049285ac82fe6ee335c725ce6a91/assets/look-beyond/stack.svg" width="100%" alt="Tech Stack · 기술 스택">
 
 <h4 align="center">🎨 프론트엔드</h4>
 <p align="center">
@@ -53,7 +59,9 @@
   <img src="https://img.shields.io/badge/Twinmotion-263645?style=for-the-badge" alt="Twinmotion">
 </p>
 
-<img src="https://raw.githubusercontent.com/bo818od/bo818od/ca10705bf6ea81633bb53203160a4617bc99c00f/assets/look-beyond/activity.svg" width="100%" alt="Programming Stats · 개발 통계">
+<br>
+
+<img src="https://raw.githubusercontent.com/bo818od/bo818od/feb8647037dae5fe9c79c1bc091f9b877af02f42/assets/look-beyond/activity.svg" width="100%" alt="Programming Stats · 개발 통계">
 
 <p align="center">
   <img src="./assets/look-beyond/languages-by-commit.svg?v=47660518687" width="48%" alt="Top Languages by Commit · 커밋 기준 언어 비중">
