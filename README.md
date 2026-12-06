@@ -1,18 +1,18 @@
 <img src="https://raw.githubusercontent.com/bo818od/bo818od/0d7cf7e4a33d1ac886427a845790ddc80b98a47f/assets/look-beyond/hero.svg" width="100%" alt="Look Beyond · @bo818od · 공간을 만들고, 데이터에 길을 내는 웹 개발">
 
-<p align="center">
-  <a href="https://blog.naver.com/bo818od/"><img src="https://img.shields.io/badge/Naver%20Blog-03C75A?style=flat-square&amp;logo=naver&amp;logoColor=white" alt="Naver Blog"></a>
-  <a href="https://instagram.com/bo818od"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&amp;logo=instagram&amp;logoColor=white" alt="Instagram"></a>
-  <a href="mailto:bokyeong818@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=flat-square&amp;logo=gmail&amp;logoColor=white" alt="Gmail"></a>
-</p>
-
 <br>
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/bo818od/bo818od/bd4f390f3bd84784ecabb201446d8e80dfec6551/assets/look-beyond/name.svg" width="100%" alt="김보경 · Kim Bokyeong">
 </p>
 
-✨ 공간을 설계하듯, 복잡한 데이터도 쉽게 탐색할 수 있는 화면을 만들어요.
+<p align="center">
+  <a href="https://blog.naver.com/bo818od/"><img src="https://img.shields.io/badge/Naver%20Blog-03C75A?style=flat-square&amp;logo=naver&amp;logoColor=white" alt="Naver Blog"></a>
+  <a href="https://instagram.com/bo818od"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&amp;logo=instagram&amp;logoColor=white" alt="Instagram"></a>
+  <a href="mailto:bokyeong818@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=flat-square&amp;logo=gmail&amp;logoColor=white" alt="Gmail"></a>
+</p>
+
+<p align="center">✨ 공간을 설계하듯, 복잡한 데이터도 쉽게 탐색할 수 있는 화면을 만들어요.</p>
 
 <br>
 
