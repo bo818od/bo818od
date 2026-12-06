@@ -36,10 +36,7 @@
 </g>
 
 </g>
-<text x="56" y="65" class="ko teal" font-size="18" font-weight="500">김보경</text>
-<text x="122" y="65" class="en teal" font-size="17" font-weight="500">Kim Bokyeong</text>
-<path d="M266 50V66" stroke="#BCD9DD"/>
-<text x="280" y="65" class="ui muted" font-size="14" letter-spacing=".7">@bo818od</text>
+<text x="56" y="65" class="ui muted" font-size="14" letter-spacing=".7">@bo818od</text>
 <text x="50" y="152" class="en teal" font-size="71" font-weight="500" letter-spacing="-2.8">Look Beyond</text>
 <text x="56" y="198" class="ko muted" font-size="21" font-weight="500">공간을 만들고, 데이터에 길을 내는 웹 개발</text>
 </svg>
