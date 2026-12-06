@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/bo818od/bo818od/4f6d1cff045a3b0c89307f5e7dd033814ac38379/assets/look-beyond/about.svg" width="100%" alt="About Me · 소개">
 
-✨ 3D 공간과 데이터를 웹에서 직접 탐색할 수 있는 화면을 만들어요. Three.js로 구현한 3D 서재와 Python·Streamlit 기반의 KBO 기록 탐색 앱을 아래에서 볼 수 있어요.
+✨ 공간을 설계하듯, 복잡한 데이터도 쉽게 탐색할 수 있는 화면을 만들어요.
 
 <br>
 
