@@ -1,4 +1,4 @@
-<img src="./assets/look-beyond/hero.svg?v=6" width="100%" alt="Look Beyond · @bo818od · 3D 인터페이스와 데이터 앱을 만드는 기록">
+<img src="https://raw.githubusercontent.com/bo818od/bo818od/ff68e9cfce2584e23c328275d4d14c6ffa57a127/assets/look-beyond/hero.svg" width="100%" alt="Look Beyond · @bo818od · 3D 인터페이스와 데이터 앱을 만드는 기록">
 
 <p align="center">
   <a href="https://blog.naver.com/bo818od/"><img src="https://img.shields.io/badge/Naver%20Blog-03C75A?style=flat-square&amp;logo=naver&amp;logoColor=white" alt="Naver Blog"></a>
