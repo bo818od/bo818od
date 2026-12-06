@@ -3,7 +3,7 @@
 <br>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/bo818od/bo818od/bd4f390f3bd84784ecabb201446d8e80dfec6551/assets/look-beyond/name.svg" width="100%" alt="김보경 · Kim Bokyeong">
+  <img src="https://raw.githubusercontent.com/bo818od/bo818od/b8bc2a1fb8f1bcdb48234ecfb7cf8b42480fa327/assets/look-beyond/name.svg" width="100%" alt="김보경 · Kim Bokyeong">
 </p>
 
 <p align="center">
