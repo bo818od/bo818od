@@ -2,6 +2,7 @@
 <style>
 .en{font-family:Georgia,'Times New Roman',serif}.ko{font-family:'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif}.ui{font-family:system-ui,sans-serif}.base{fill:#ffffff;stroke:#BCD9DD}.text{fill:#005B68}.muted{fill:#35616b}.teal{fill:#006b77}.line{stroke:#27838d}.hair{stroke:#b0d4d8}.card{fill:#EDF7F8}.node{fill:#0b7886}
 
+@media (prefers-reduced-motion: reduce) { .motion { display:none } }
 </style>
 
 <defs><clipPath id="frame"><rect x="1" y="1" width="978" height="282" rx="20"/></clipPath><linearGradient id="wash" x1="100%" y1="0%" x2="0%" y2="0%"><stop offset="0" stop-color="#006B77"/><stop offset=".18" stop-color="#40929E"/><stop offset=".38" stop-color="#B4D7DC"/><stop offset=".56" stop-color="#FFFFFF"/><stop offset="1" stop-color="#FFFFFF"/></linearGradient></defs>
@@ -11,9 +12,21 @@
 <g fill="none" stroke="#FFFFFF" stroke-opacity=".38"><ellipse cx="778" cy="145" rx="49" ry="26" transform="rotate(-23 778 145)"/><ellipse cx="778" cy="145" rx="70" ry="41" transform="rotate(-23 778 145)"/><ellipse cx="778" cy="145" rx="91" ry="56" transform="rotate(-23 778 145)"/><ellipse cx="778" cy="145" rx="112" ry="71" transform="rotate(-23 778 145)"/><ellipse cx="778" cy="145" rx="133" ry="86" transform="rotate(-23 778 145)"/><ellipse cx="778" cy="145" rx="154" ry="101" transform="rotate(-23 778 145)"/><ellipse cx="778" cy="145" rx="175" ry="116" transform="rotate(-23 778 145)"/><path d="M580 145h394M778 4v280" stroke-dasharray="2 5"/></g>
 <g><path d="M660 209 Q727 195 760 130 T875 69" stroke="#FFFFFF" stroke-width="2" fill="none"/>
 <circle cx="659" cy="209" r="4" fill="#FFFFFF"/><circle cx="760" cy="130" r="4" fill="#FFFFFF"/><path d="M875 57v24m-12-12h24" stroke="#FFFFFF" stroke-width="1.5"/><circle cx="875" cy="69" r="4" fill="#FFFFFF"/>
-</g><path d="M32 251h916" class="hair" fill="none"/>
+</g><g class="motion" fill="none" stroke="#FFFFFF" stroke-width="1.4">
+  <path d="M518 223 C634 258 721 207 797 208 S920 231 1004 175" opacity=".34">
+    <animate attributeName="d" dur="10s" repeatCount="indefinite" calcMode="spline" keyTimes="0;.5;1" keySplines=".42 0 .58 1;.42 0 .58 1" values="M518 223 C634 258 721 207 797 208 S920 231 1004 175;M518 237 C634 202 721 246 797 198 S920 197 1004 211;M518 223 C634 258 721 207 797 208 S920 231 1004 175"/>
+  </path>
+  <path d="M518 244 C650 211 715 261 802 230 S919 222 1004 211" opacity=".25">
+    <animate attributeName="d" dur="13s" repeatCount="indefinite" calcMode="spline" keyTimes="0;.5;1" keySplines=".42 0 .58 1;.42 0 .58 1" values="M518 244 C650 211 715 261 802 230 S919 222 1004 211;M518 232 C650 265 715 216 802 243 S919 245 1004 187;M518 244 C650 211 715 261 802 230 S919 222 1004 211"/>
+  </path>
+  <circle r="5" fill="#FFFFFF" stroke-opacity=".4">
+    <animateMotion path="M660 209 Q727 195 760 130 T875 69" dur="7s" repeatCount="indefinite" calcMode="linear"/>
+    <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.13;.84;1" dur="7s" repeatCount="indefinite"/>
+  </circle>
+</g>
+<path d="M32 251h916" class="hair" fill="none"/>
 </g>
 <text x="55" y="65" class="ui teal" font-size="17" font-weight="650" letter-spacing="2">@bo818od</text>
 <text x="50" y="152" class="en teal" font-size="79" letter-spacing="-2.5">Look Beyond</text>
-<text x="56" y="198" class="ko muted" font-size="22" font-weight="550">파이썬과 웹 개발을 공부하는 기록</text>
+<text x="56" y="198" class="ko muted" font-size="22" font-weight="550">3D 인터페이스와 데이터 앱을 만드는 기록</text>
 </svg>
