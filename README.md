@@ -36,7 +36,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Python-285580?style=for-the-badge&amp;logo=python&amp;logoColor=white" alt="Python">
   <img src="https://img.shields.io/badge/LangGraph-41467C?style=for-the-badge&amp;logo=langgraph&amp;logoColor=white" alt="LangGraph">
-  <img src="https://img.shields.io/badge/Chroma-64417B?style=for-the-badge" alt="Chroma">
+  <img src="https://img.shields.io/badge/Chroma-64417B?style=for-the-badge&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgd2lkdGg9IjI0IiBoZWlnaHQ9IjI0Ij48Y2lyY2xlIGN4PSI4IiBjeT0iOCIgcj0iNSIgZmlsbD0iI2ZmZiIvPjxjaXJjbGUgY3g9IjE2IiBjeT0iOCIgcj0iNSIgZmlsbD0iI2ZmZiIgb3BhY2l0eT0iLjc1Ii8%2BPGNpcmNsZSBjeD0iOCIgY3k9IjE2IiByPSI1IiBmaWxsPSIjZmZmIiBvcGFjaXR5PSIuNzUiLz48Y2lyY2xlIGN4PSIxNiIgY3k9IjE2IiByPSI1IiBmaWxsPSIjZmZmIiBvcGFjaXR5PSIuNTUiLz48L3N2Zz4%3D" alt="Chroma">
   <img src="https://img.shields.io/badge/Streamlit-A22C49?style=for-the-badge&amp;logo=streamlit&amp;logoColor=white" alt="Streamlit">
   <img src="https://img.shields.io/badge/scikit--learn-98490A?style=for-the-badge&amp;logo=scikitlearn&amp;logoColor=white" alt="scikit-learn">
 </p>
@@ -44,12 +44,13 @@
 <h4 align="center">🛠️ Tools</h4>
 <p align="center">
   <img src="https://img.shields.io/badge/Git-B93526?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="Git">
-  <img src="https://img.shields.io/badge/Adobe-B81C23?style=for-the-badge" alt="Adobe">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub">
+  <img src="https://img.shields.io/badge/Adobe-B81C23?style=for-the-badge&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgd2lkdGg9IjI0IiBoZWlnaHQ9IjI0Ij48cGF0aCBmaWxsPSIjZmZmIiBkPSJNMiAzaDhMMiAyMVYzem0xMiAwaDh2MThMMTQgM3ptLTIgOCA1IDEwaC00bC0xLjItMi44SDguNkwxMiAxMXoiLz48L3N2Zz4%3D" alt="Adobe">
   <img src="https://img.shields.io/badge/Figma-242424?style=for-the-badge&amp;logo=figma&amp;logoColor=white" alt="Figma">
-  <img src="https://img.shields.io/badge/CAD-006B77?style=for-the-badge" alt="CAD">
+  <img src="https://img.shields.io/badge/CAD-006B77?style=for-the-badge&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgd2lkdGg9IjI0IiBoZWlnaHQ9IjI0Ij48ZyBmaWxsPSJub25lIiBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iMS44IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxjaXJjbGUgY3g9IjEyIiBjeT0iNSIgcj0iMiIvPjxwYXRoIGQ9Ik0xMSA3IDUgMjFtOC0xNCA2IDE0TTcgMTVoMTBNMTIgMTN2NCIvPjwvZz48L3N2Zz4%3D" alt="CAD">
   <img src="https://img.shields.io/badge/Blender-A7470B?style=for-the-badge&amp;logo=blender&amp;logoColor=white" alt="Blender">
   <img src="https://img.shields.io/badge/SketchUp-005F9E?style=for-the-badge&amp;logo=sketchup&amp;logoColor=white" alt="SketchUp">
-  <img src="https://img.shields.io/badge/Twinmotion-263645?style=for-the-badge" alt="Twinmotion">
+  <img src="https://img.shields.io/badge/Twinmotion-263645?style=for-the-badge&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgd2lkdGg9IjI0IiBoZWlnaHQ9IjI0Ij48cGF0aCBmaWxsPSIjZmZmIiBkPSJNMiA1aDEwbC0yIDNIOHYxMEg1VjhIMlY1em0xMCAyIDQgNSA0LTVoMnYxMWgtM3YtNmwtMyA0LTMtNHY2aC0zdi04bDItM3oiLz48L3N2Zz4%3D" alt="Twinmotion">
 </p>
 
 <br>
