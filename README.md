@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/bo818od/bo818od/16016d15de8977db548c622587beab94135ed8a8/assets/look-beyond/hero.svg" width="100%" alt="Look Beyond · @bo818od · 공간을 만들고, 데이터에 길을 내는 웹 개발">
+<img src="https://raw.githubusercontent.com/bo818od/bo818od/ae6ae965787a8fda2df6638183e766099bb340a0/assets/look-beyond/hero.svg" width="100%" alt="Look Beyond · 김보경 · Kim Bokyeong · @bo818od · 공간을 만들고, 데이터에 길을 내는 웹 개발">
 
 <p align="center">
   <a href="https://blog.naver.com/bo818od/"><img src="https://img.shields.io/badge/Naver%20Blog-03C75A?style=flat-square&amp;logo=naver&amp;logoColor=white" alt="Naver Blog"></a>
