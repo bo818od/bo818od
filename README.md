@@ -1,4 +1,4 @@
-<img src="./assets/look-beyond/hero.svg?v=5" width="100%" alt="Look Beyond · @bo818od · 파이썬과 웹 개발을 공부하는 기록">
+<img src="./assets/look-beyond/hero.svg?v=6" width="100%" alt="Look Beyond · @bo818od · 3D 인터페이스와 데이터 앱을 만드는 기록">
 
 <p align="center">
   <a href="https://blog.naver.com/bo818od/"><img src="https://img.shields.io/badge/Naver%20Blog-03C75A?style=flat-square&amp;logo=naver&amp;logoColor=white" alt="Naver Blog"></a>
@@ -8,18 +8,21 @@
 
 <img src="./assets/look-beyond/about.svg?v=4" width="100%" alt="About Me · 소개">
 
-안녕하세요, `bo818od`입니다. Python과 웹 개발을 공부하고, 실습하며 배운 내용을 GitHub에 기록하고 있어요.
+✨ 안녕하세요, `bo818od`입니다. **3D 공간과 데이터를 웹에서 직접 탐색할 수 있는 화면**을 만들고 있어요.
+
+- 🎨 **3D 인터페이스** — BOOK:plan에서 Three.js로 서재와 책을 구현하고, 독서 계획과 진도 기록을 한 화면에 연결했어요.
+- 📊 **데이터 탐색** — Allkbo에서 Python과 Streamlit으로 KBO 선수 기록 검색과 기록 기반 빙고를 구현했어요.
 
 <img src="./assets/look-beyond/projects.svg?v=6" width="100%" alt="Featured Projects · 대표 프로젝트">
 
 | 프로젝트 | 만든 것 | 미리보기 |
 | :--- | :--- | :---: |
-| [**BOOK:plan**](https://github.com/bo818od/book-planner) | 책을 찾고 목표 날짜에 맞춰 하루 분량을 계산하며, 달력에 독서 진도를 기록하는 3D 서재 | [서재 화면](https://github.com/bo818od/book-planner/blob/main/assets/study/reading-room.webp) |
-| [**Allkbo**](https://github.com/bo818od/all-kbo) | 팀·선수의 KBO 기록과 수상 이력을 탐색하고, 기록 조건으로 크보빙고를 푸는 Streamlit 앱 | [빙고 화면](https://github.com/bo818od/all-kbo/blob/main/streamlit_lab/docs/screenshots/04_hard_bingo.png) |
+| 📚 [**BOOK:plan**](https://github.com/bo818od/book-planner) | 책을 찾고 목표 날짜에 맞춰 하루 분량을 계산하며, 달력에 독서 진도를 기록하는 3D 서재 | [서재 화면](https://github.com/bo818od/book-planner/blob/main/assets/study/reading-room.webp) |
+| ⚾ [**Allkbo**](https://github.com/bo818od/all-kbo) | 팀·선수의 KBO 기록과 수상 이력을 탐색하고, 기록 조건으로 크보빙고를 푸는 Streamlit 앱 | [빙고 화면](https://github.com/bo818od/all-kbo/blob/main/streamlit_lab/docs/screenshots/04_hard_bingo.png) |
 
 <img src="./assets/look-beyond/stack.svg?v=4" width="100%" alt="Tech Stack · 기술 스택">
 
-<h4 align="center">프론트엔드</h4>
+<h4 align="center">🎨 프론트엔드</h4>
 <p align="center">
   <img src="https://img.shields.io/badge/HTML5-A83A22?style=for-the-badge&amp;logo=html5&amp;logoColor=white" alt="HTML5">
   <img src="https://img.shields.io/badge/CSS3-1756A9?style=for-the-badge&amp;logo=css&amp;logoColor=white" alt="CSS3">
@@ -27,13 +30,13 @@
   <img src="https://img.shields.io/badge/Three.js-234855?style=for-the-badge&amp;logo=threedotjs&amp;logoColor=white" alt="Three.js">
 </p>
 
-<h4 align="center">백엔드 · 데이터베이스</h4>
+<h4 align="center">🗄️ 백엔드 · 데이터베이스</h4>
 <p align="center">
   <img src="https://img.shields.io/badge/FastAPI-007B70?style=for-the-badge&amp;logo=fastapi&amp;logoColor=white" alt="FastAPI">
   <img src="https://img.shields.io/badge/SQLite-22536D?style=for-the-badge&amp;logo=sqlite&amp;logoColor=white" alt="SQLite">
 </p>
 
-<h4 align="center">AI · 데이터</h4>
+<h4 align="center">📊 AI · 데이터</h4>
 <p align="center">
   <img src="https://img.shields.io/badge/Python-285580?style=for-the-badge&amp;logo=python&amp;logoColor=white" alt="Python">
   <img src="https://img.shields.io/badge/LangGraph-41467C?style=for-the-badge&amp;logo=langgraph&amp;logoColor=white" alt="LangGraph">
@@ -42,7 +45,7 @@
   <img src="https://img.shields.io/badge/scikit--learn-98490A?style=for-the-badge&amp;logo=scikitlearn&amp;logoColor=white" alt="scikit-learn">
 </p>
 
-<h4 align="center">Tools</h4>
+<h4 align="center">🛠️ Tools</h4>
 <p align="center">
   <img src="https://img.shields.io/badge/Git-B93526?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="Git">
   <img src="https://img.shields.io/badge/Adobe-B81C23?style=for-the-badge" alt="Adobe">
