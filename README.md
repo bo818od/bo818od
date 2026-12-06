@@ -10,12 +10,12 @@
 
 안녕하세요, `bo818od`입니다. Python과 웹 개발을 공부하고, 실습하며 배운 내용을 GitHub에 기록하고 있어요.
 
-<img src="./assets/look-beyond/projects.svg?v=4" width="100%" alt="Featured Projects · 실습 프로젝트">
+<img src="./assets/look-beyond/projects.svg?v=6" width="100%" alt="Featured Projects · 대표 프로젝트">
 
-<p>
-  <a href="https://github.com/bo818od/16th_d02"><img src="./assets/look-beyond/web.svg?v=5" width="49%" alt="16th_d02 · HTML, CSS, JavaScript 웹 페이지 구현 실습"></a>
-  <a href="https://github.com/bo818od/SSAFYPYTHON"><img src="./assets/look-beyond/python.svg?v=5" width="49%" alt="SSAFYPYTHON · 파이썬 실습 자료 포크"></a>
-</p>
+| 프로젝트 | 만든 것 | 미리보기 |
+| :--- | :--- | :---: |
+| [**BOOK:plan**](https://github.com/bo818od/book-planner) | 책을 찾고 목표 날짜에 맞춰 하루 분량을 계산하며, 달력에 독서 진도를 기록하는 3D 서재 | [서재 화면](https://github.com/bo818od/book-planner/blob/main/assets/study/reading-room.webp) |
+| [**Allkbo**](https://github.com/bo818od/all-kbo) | 팀·선수의 KBO 기록과 수상 이력을 탐색하고, 기록 조건으로 크보빙고를 푸는 Streamlit 앱 | [빙고 화면](https://github.com/bo818od/all-kbo/blob/main/streamlit_lab/docs/screenshots/04_hard_bingo.png) |
 
 <img src="./assets/look-beyond/stack.svg?v=4" width="100%" alt="Tech Stack · 기술 스택">
 
