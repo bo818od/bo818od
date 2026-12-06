@@ -19,7 +19,13 @@
 
 <img src="./assets/look-beyond/stack.svg?v=4" width="100%" alt="Tech Stack · 기술 스택">
 
-<img src="./assets/look-beyond/stack-grid.svg?v=5" width="100%" alt="프로그래밍 언어 Python, JavaScript · 웹 마크업 및 스타일링 HTML, CSS">
+### Skills
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=161616&labelColor=F7DF1E) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square)
+
+### Tools
+
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![Adobe](https://img.shields.io/badge/Adobe-DA1F26?style=flat-square) ![Figma](https://img.shields.io/badge/Figma-242424?style=flat-square&logo=figma&logoColor=white) ![CAD](https://img.shields.io/badge/CAD-006B77?style=flat-square) ![Blender](https://img.shields.io/badge/Blender-B74B00?style=flat-square&logo=blender&logoColor=white) ![SketchUp](https://img.shields.io/badge/SketchUp-005F9E?style=flat-square&logo=sketchup&logoColor=white) ![Twinmotion](https://img.shields.io/badge/Twinmotion-263645?style=flat-square)
 
 <img src="./assets/look-beyond/activity.svg?v=4" width="100%" alt="Programming Stats · 개발 통계">
 
