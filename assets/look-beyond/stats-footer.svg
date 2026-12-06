@@ -4,19 +4,15 @@
 
 .bg{fill:#ffffff;stroke:#BCD9DD}.type{fill:#005B68}.wave{fill:none;stroke:#007788;stroke-width:1.2}</style>
 <defs>
-  <radialGradient id="footer-wash" cx="76%" cy="44%" r="62%">
-    <stop stop-color="#006B77" stop-opacity=".27"/>
-    <stop offset="1" stop-color="#006B77" stop-opacity="0"/>
-  </radialGradient>
+  <linearGradient id="footer-tide" x1="0%" y1="0%" x2="100%" y2="0%">
+    <stop offset="0" stop-color="#006B77" stop-opacity=".09"/>
+    <stop offset=".48" stop-color="#006B77" stop-opacity=".15"/>
+    <stop offset="1" stop-color="#006B77" stop-opacity=".39"/>
+  </linearGradient>
 </defs>
-<ellipse cx="822" cy="48" rx="170" ry="64" fill="url(#footer-wash)"/>
-<g fill="none" stroke="#007788" stroke-opacity=".23">
-  <ellipse cx="813" cy="46" rx="48" ry="15" transform="rotate(-13 813 46)"/>
-  <ellipse cx="813" cy="46" rx="73" ry="23" transform="rotate(-13 813 46)"/>
-  <ellipse cx="813" cy="46" rx="98" ry="31" transform="rotate(-13 813 46)"/>
-  <path d="M70 71C224 50 390 85 569 70S768 53 822 46" stroke-opacity=".25"/>
+<g fill="none" stroke="url(#footer-tide)" stroke-width="1.25">
+  <path d="M0 67C160 43 251 57 380 67S582 76 707 61S894 45 980 52"/>
+  <path d="M0 75C151 52 257 67 391 75S593 80 710 69S897 52 980 59" opacity=".72"/>
 </g>
-<path d="M750 60Q785 56 813 39T881 22" fill="none" stroke="#007788" stroke-opacity=".67"/>
-<circle cx="881" cy="22" r="2.5" fill="#007788"/>
 <text x="490" y="43" text-anchor="middle" class="type" font-family="Libre Baskerville,Georgia,serif" font-size="19">Thanks for visiting · bo818od</text>
 </svg>
