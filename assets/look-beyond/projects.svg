@@ -4,5 +4,5 @@
 
 </style>
 
-<rect x="1" y="1" width="978" height="64" rx="10" class="base"/><rect x="18" y="19" width="4" height="28" rx="2" class="node"/><text x="34" y="44" class="en text" font-size="31">Featured Projects</text><text x="948" y="41" text-anchor="end" class="ko muted" font-size="16">실습 프로젝트</text>
+<rect x="1" y="1" width="978" height="64" rx="10" class="base"/><rect x="18" y="19" width="4" height="28" rx="2" class="node"/><text x="34" y="44" class="en text" font-size="31">Featured Projects</text><text x="948" y="41" text-anchor="end" class="ko muted" font-size="16">대표 프로젝트</text>
 </svg>
