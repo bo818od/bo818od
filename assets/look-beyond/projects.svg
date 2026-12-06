@@ -5,7 +5,8 @@
 
 .en{font-family:'Libre Baskerville',Georgia,'Times New Roman',serif}.ko{font-family:'Noto Sans KR','Pretendard','Malgun Gothic','Apple SD Gothic Neo',sans-serif}.ui{font-family:system-ui,sans-serif}.base{fill:#ffffff;stroke:#BCD9DD}.text{fill:#005B68}.muted{fill:#35616b}.teal{fill:#006b77}.line{stroke:#27838d}.hair{stroke:#b0d4d8}.card{fill:#EDF7F8}.node{fill:#0b7886}
 
+@media (prefers-color-scheme:dark){.text{fill:#82D4DD}.muted{fill:#B3CBD1}.divider{stroke:#315962}}
 </style>
 
-<rect x="1" y="1" width="978" height="64" rx="10" class="base"/><rect x="18" y="19" width="4" height="28" rx="2" class="node"/><text x="34" y="44" class="en text" font-size="31">Featured Projects</text><text x="948" y="41" text-anchor="end" class="ko muted" font-size="16">대표 프로젝트</text>
+<path class="divider" d="M0 59.5H980" fill="none" stroke="#BCD9DD"/><text x="0" y="38" class="en text" font-size="31">Featured Projects</text><text x="979" y="37" text-anchor="end" class="ko muted" font-size="16">대표 프로젝트</text>
 </svg>
