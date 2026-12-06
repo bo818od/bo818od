@@ -72,4 +72,4 @@
 
 <img src="./assets/contribution-snake.svg?v=3" width="100%" alt="피콕블루 뱀이 GitHub 기여 달력을 지나가는 애니메이션">
 
-<img src="https://raw.githubusercontent.com/bo818od/bo818od/728560b52fd6287e957833dd3512bb95106b0e57/assets/look-beyond/stats-footer.svg" width="100%" alt="Thanks for visiting · bo818od">
+<img src="https://raw.githubusercontent.com/bo818od/bo818od/bdbf2bc77870a35486d7f021de64fa68b17c71c6/assets/look-beyond/stats-footer.svg" width="100%" alt="Thanks for visiting · bo818od">
