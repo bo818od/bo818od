@@ -24,6 +24,7 @@
   <img src="https://img.shields.io/badge/CSS3-1756A9?style=for-the-badge&amp;logo=css&amp;logoColor=white" alt="CSS3">
   <img src="https://img.shields.io/badge/JavaScript-806113?style=for-the-badge&amp;logo=javascript&amp;logoColor=white" alt="JavaScript">
   <img src="https://img.shields.io/badge/Three.js-234855?style=for-the-badge&amp;logo=threedotjs&amp;logoColor=white" alt="Three.js">
+  <img src="https://img.shields.io/badge/Canvas%202D-006B77?style=for-the-badge&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgd2lkdGg9IjI0IiBoZWlnaHQ9IjI0Ij48cmVjdCB4PSIzIiB5PSI0IiB3aWR0aD0iMTgiIGhlaWdodD0iMTYiIHJ4PSIyIiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iMiIvPjxwYXRoIGQ9Im02IDE2IDQtNSAzIDMgMi0yIDMgNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48Y2lyY2xlIGN4PSIxNi41IiBjeT0iOC41IiByPSIxLjUiIGZpbGw9IiNmZmYiLz48L3N2Zz4%3D" alt="Canvas 2D">
 </p>
 
 <h4 align="center">🗄️ 백엔드 · 데이터베이스</h4>
@@ -50,7 +51,7 @@
   <img src="https://img.shields.io/badge/CAD-006B77?style=for-the-badge&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgd2lkdGg9IjI0IiBoZWlnaHQ9IjI0Ij48ZyBmaWxsPSJub25lIiBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iMS44IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxjaXJjbGUgY3g9IjEyIiBjeT0iNSIgcj0iMiIvPjxwYXRoIGQ9Ik0xMSA3IDUgMjFtOC0xNCA2IDE0TTcgMTVoMTBNMTIgMTN2NCIvPjwvZz48L3N2Zz4%3D" alt="CAD">
   <img src="https://img.shields.io/badge/Blender-A7470B?style=for-the-badge&amp;logo=blender&amp;logoColor=white" alt="Blender">
   <img src="https://img.shields.io/badge/SketchUp-005F9E?style=for-the-badge&amp;logo=sketchup&amp;logoColor=white" alt="SketchUp">
-  <img src="https://img.shields.io/badge/Twinmotion-263645?style=for-the-badge&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgd2lkdGg9IjI0IiBoZWlnaHQ9IjI0Ij48cGF0aCBmaWxsPSIjZmZmIiBkPSJNMiA1aDEwbC0yIDNIOHYxMEg1VjhIMlY1em0xMCAyIDQgNSA0LTVoMnYxMWgtM3YtNmwtMyA0LTMtNHY2aC0zdi04bDItM3oiLz48L3N2Zz4%3D" alt="Twinmotion">
+  <img src="https://img.shields.io/badge/VS%20Code-0064A1?style=for-the-badge&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgd2lkdGg9IjI0IiBoZWlnaHQ9IjI0Ij48cGF0aCBmaWxsPSIjZmZmIiBkPSJtMTcgMiA1IDIuNXYxNUwxNyAyMmwtNy44LTcuM0w1IDE4bC0zLTIuN0w2LjQgMTIgMiA4LjcgNSA2bDQuMiAzLjNMMTcgMnptMCA1LjNMMTEuOCAxMmw1LjIgNC43VjcuM3oiLz48L3N2Zz4%3D" alt="VS Code">
 </p>
 
 <br>
