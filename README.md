@@ -15,7 +15,7 @@
 
 <p align="center">✨ 공간을 설계하듯, 복잡한 데이터도 쉽게 탐색할 수 있는 화면을 만들어요.</p>
 
-<br>
+<br><br>
 
 <img src="https://raw.githubusercontent.com/bo818od/bo818od/d4ba0ed9cd5d049285ac82fe6ee335c725ce6a91/assets/look-beyond/stack.svg" width="100%" alt="Tech Stack · 기술 스택">
 
@@ -55,7 +55,7 @@
   <img src="https://img.shields.io/badge/VS%20Code-0064A1?style=for-the-badge&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgd2lkdGg9IjI0IiBoZWlnaHQ9IjI0Ij48cGF0aCBmaWxsPSIjZmZmIiBkPSJtMTcgMiA1IDIuNXYxNUwxNyAyMmwtNy44LTcuM0w1IDE4bC0zLTIuN0w2LjQgMTIgMiA4LjcgNSA2bDQuMiAzLjNMMTcgMnptMCA1LjNMMTEuOCAxMmw1LjIgNC43VjcuM3oiLz48L3N2Zz4%3D" alt="VS Code">
 </p>
 
-<br>
+<br><br>
 
 <img src="https://raw.githubusercontent.com/bo818od/bo818od/47f626ea2f95c0ed6ef0289b61cc604ec0235c36/assets/look-beyond/projects.svg" width="100%" alt="Featured Projects · 대표 프로젝트">
 
@@ -64,7 +64,7 @@
 | 📚 [**BOOK:plan**](https://github.com/bo818od/book-planner) | 목표 날짜에 맞춰 하루 분량을 계산하고, 달력에 진도를 기록하는 3D 독서 플래너 | [서재 화면](https://github.com/bo818od/book-planner/blob/main/assets/study/reading-room.webp) |
 | ⚾ [**Allkbo**](https://github.com/bo818od/all-kbo) | KBO 선수 기록과 수상 이력을 탐색하고, 기록 조건으로 야구 빙고를 푸는 앱 | [빙고 화면](https://github.com/bo818od/all-kbo/blob/main/streamlit_lab/docs/screenshots/04_hard_bingo.png) |
 
-<br>
+<br><br>
 
 <img src="https://raw.githubusercontent.com/bo818od/bo818od/feb8647037dae5fe9c79c1bc091f9b877af02f42/assets/look-beyond/activity.svg" width="100%" alt="Programming Stats · 개발 통계">
 
