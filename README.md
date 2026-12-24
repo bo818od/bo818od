@@ -22,12 +22,14 @@
   <a href="https://github.com/bo818od/book-plan"><img src="https://img.shields.io/badge/CSS3-1756A9?style=for-the-badge&amp;logo=css&amp;logoColor=white" alt="CSS3"></a>
   <a href="https://github.com/bo818od/book-plan"><img src="https://img.shields.io/badge/JavaScript-806113?style=for-the-badge&amp;logo=javascript&amp;logoColor=white" alt="JavaScript"></a>
   <a href="https://github.com/bo818od/book-plan"><img src="https://img.shields.io/badge/Three.js-234855?style=for-the-badge&amp;logo=threedotjs&amp;logoColor=white" alt="Three.js"></a>
+  <a href="https://github.com/bo818od/ttukttak-hankki"><img src="https://img.shields.io/badge/Vue%203-24795D?style=for-the-badge&amp;logo=vuedotjs&amp;logoColor=white" alt="Vue 3"></a>
   <a href="https://github.com/bo818od/book-plan"><img src="https://img.shields.io/badge/Canvas%202D-006B77?style=for-the-badge&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgd2lkdGg9IjI0IiBoZWlnaHQ9IjI0Ij48cmVjdCB4PSIzIiB5PSI0IiB3aWR0aD0iMTgiIGhlaWdodD0iMTYiIHJ4PSIyIiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iMiIvPjxwYXRoIGQ9Im02IDE2IDQtNSAzIDMgMi0yIDMgNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48Y2lyY2xlIGN4PSIxNi41IiBjeT0iOC41IiByPSIxLjUiIGZpbGw9IiNmZmYiLz48L3N2Zz4%3D" alt="Canvas 2D"></a>
 </p>
 
 <h4 align="center">🗄️ 백엔드 · 데이터베이스</h4>
 <p align="center">
   <a href="https://github.com/bo818od/book-plan"><img src="https://img.shields.io/badge/FastAPI-007B70?style=for-the-badge&amp;logo=fastapi&amp;logoColor=white" alt="FastAPI"></a>
+  <a href="https://github.com/bo818od/ttukttak-hankki"><img src="https://img.shields.io/badge/Django%20REST%20Framework-0C4B33?style=for-the-badge&amp;logo=django&amp;logoColor=white" alt="Django REST Framework"></a>
   <a href="https://github.com/bo818od/book-plan"><img src="https://img.shields.io/badge/SQLite-22536D?style=for-the-badge&amp;logo=sqlite&amp;logoColor=white" alt="SQLite"></a>
 </p>
 
