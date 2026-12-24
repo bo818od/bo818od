@@ -61,8 +61,9 @@
 
 | 프로젝트 | 만든 것 | 미리보기 |
 | :--- | :--- | :---: |
-| 📚 [**BOOK:plan**](https://github.com/bo818od/book-planner) | 목표 날짜에 맞춰 하루 분량을 계산하고, 달력에 진도를 기록하는 3D 독서 플래너 | [서재 화면](https://github.com/bo818od/book-planner/blob/main/assets/study/reading-room.webp) |
-| ⚾ [**Allkbo**](https://github.com/bo818od/all-kbo) | KBO 선수 기록과 수상 이력을 탐색하고, 기록 조건으로 야구 빙고를 푸는 앱 | [빙고 화면](https://github.com/bo818od/all-kbo/blob/main/streamlit_lab/docs/screenshots/04_hard_bingo.png) |
+| 📚 [**BOOK:plan**](https://github.com/bo818od/book-plan) | 목표 날짜에 맞춰 하루 분량을 계산하고, 달력에 진도를 기록하는 3D 독서 플래너 | [서재 화면](https://github.com/bo818od/book-plan/blob/main/3.%20%EC%8B%A4%ED%96%89%ED%99%94%EB%A9%B4/01-study.png) |
+| ⚾ [**Allkbo**](https://github.com/bo818od/all-kbo) | KBO 선수 기록과 수상 이력을 탐색하고, 기록 조건으로 야구 빙고를 푸는 앱 | [빙고 화면](https://github.com/bo818od/all-kbo/blob/main/3.%20%EC%8B%A4%ED%96%89%ED%99%94%EB%A9%B4/04_hard_bingo.png) |
+| 🍳 [**뚝딱한끼**](https://github.com/bo818od/ttukttak-hankki) | 냉장고 재료와 소비기한을 확인하고, 가진 재료로 만들 수 있는 요리를 찾는 서비스 | [홈과 식단 도우미](https://github.com/bo818od/ttukttak-hankki/blob/master/3.%20%EC%8B%A4%ED%96%89%ED%99%94%EB%A9%B4/01-home.png) |
 
 <br><br>
 
