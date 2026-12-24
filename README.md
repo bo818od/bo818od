@@ -12,7 +12,7 @@
   <a href="mailto:bokyeong818@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=flat-square&amp;logo=gmail&amp;logoColor=white" alt="Gmail"></a>
 </p>
 
-<img src="https://raw.githubusercontent.com/bo818od/bo818od/d4ba0ed9cd5d049285ac82fe6ee335c725ce6a91/assets/look-beyond/stack.svg" width="100%" alt="Tech Stack · 기술 스택">
+## Tech Stack
 
 <h4 align="center">🎨 프론트엔드</h4>
 <p align="center">
