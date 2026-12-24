@@ -14,8 +14,8 @@
 
 ## Tech Stack
 
-<h4 align="center">🎨 프론트엔드</h4>
 <p align="center">
+  <strong>🎨 프론트엔드</strong><br>
   <a href="https://github.com/bo818od?tab=repositories&amp;q=topic%3Ahtml5"><img src="https://img.shields.io/badge/HTML5-A83A22?style=for-the-badge&amp;logo=html5&amp;logoColor=white" alt="HTML5"></a>
   <a href="https://github.com/bo818od?tab=repositories&amp;q=topic%3Acss3"><img src="https://img.shields.io/badge/CSS3-1756A9?style=for-the-badge&amp;logo=css&amp;logoColor=white" alt="CSS3"></a>
   <a href="https://github.com/bo818od?tab=repositories&amp;q=topic%3Ajavascript"><img src="https://img.shields.io/badge/JavaScript-806113?style=for-the-badge&amp;logo=javascript&amp;logoColor=white" alt="JavaScript"></a>
@@ -24,15 +24,15 @@
   <a href="https://github.com/bo818od?tab=repositories&amp;q=topic%3Acanvas-2d"><img src="https://img.shields.io/badge/Canvas%202D-006B77?style=for-the-badge&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgd2lkdGg9IjI0IiBoZWlnaHQ9IjI0Ij48cmVjdCB4PSIzIiB5PSI0IiB3aWR0aD0iMTgiIGhlaWdodD0iMTYiIHJ4PSIyIiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iMiIvPjxwYXRoIGQ9Im02IDE2IDQtNSAzIDMgMi0yIDMgNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48Y2lyY2xlIGN4PSIxNi41IiBjeT0iOC41IiByPSIxLjUiIGZpbGw9IiNmZmYiLz48L3N2Zz4%3D" alt="Canvas 2D"></a>
 </p>
 
-<h4 align="center">🗄️ 백엔드 · 데이터베이스</h4>
 <p align="center">
+  <strong>🗄️ 백엔드 · 데이터베이스</strong><br>
   <a href="https://github.com/bo818od?tab=repositories&amp;q=topic%3Afastapi"><img src="https://img.shields.io/badge/FastAPI-007B70?style=for-the-badge&amp;logo=fastapi&amp;logoColor=white" alt="FastAPI"></a>
   <a href="https://github.com/bo818od?tab=repositories&amp;q=topic%3Adjango-rest-framework"><img src="https://img.shields.io/badge/Django%20REST%20Framework-0C4B33?style=for-the-badge&amp;logo=django&amp;logoColor=white" alt="Django REST Framework"></a>
   <a href="https://github.com/bo818od?tab=repositories&amp;q=topic%3Asqlite"><img src="https://img.shields.io/badge/SQLite-22536D?style=for-the-badge&amp;logo=sqlite&amp;logoColor=white" alt="SQLite"></a>
 </p>
 
-<h4 align="center">📊 AI · 데이터</h4>
 <p align="center">
+  <strong>📊 AI · 데이터</strong><br>
   <a href="https://github.com/bo818od?tab=repositories&amp;q=topic%3Apython"><img src="https://img.shields.io/badge/Python-285580?style=for-the-badge&amp;logo=python&amp;logoColor=white" alt="Python"></a>
   <a href="https://github.com/bo818od?tab=repositories&amp;q=topic%3Alanggraph"><img src="https://img.shields.io/badge/LangGraph-41467C?style=for-the-badge&amp;logo=langgraph&amp;logoColor=white" alt="LangGraph"></a>
   <a href="https://github.com/bo818od?tab=repositories&amp;q=topic%3Achromadb"><img src="https://img.shields.io/badge/Chroma-64417B?style=for-the-badge&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgd2lkdGg9IjI0IiBoZWlnaHQ9IjI0Ij48Y2lyY2xlIGN4PSI4IiBjeT0iOCIgcj0iNSIgZmlsbD0iI2ZmZiIvPjxjaXJjbGUgY3g9IjE2IiBjeT0iOCIgcj0iNSIgZmlsbD0iI2ZmZiIgb3BhY2l0eT0iLjc1Ii8%2BPGNpcmNsZSBjeD0iOCIgY3k9IjE2IiByPSI1IiBmaWxsPSIjZmZmIiBvcGFjaXR5PSIuNzUiLz48Y2lyY2xlIGN4PSIxNiIgY3k9IjE2IiByPSI1IiBmaWxsPSIjZmZmIiBvcGFjaXR5PSIuNTUiLz48L3N2Zz4%3D" alt="Chroma"></a>
@@ -40,8 +40,8 @@
   <a href="https://github.com/bo818od?tab=repositories&amp;q=topic%3Ascikit-learn"><img src="https://img.shields.io/badge/scikit--learn-98490A?style=for-the-badge&amp;logo=scikitlearn&amp;logoColor=white" alt="scikit-learn"></a>
 </p>
 
-<h4 align="center">🛠️ Tools</h4>
 <p align="center">
+  <strong>🛠️ 도구</strong><br>
   <a href="https://github.com/bo818od?tab=repositories"><img src="https://img.shields.io/badge/Git-B93526?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="Git"></a>
   <a href="https://github.com/bo818od?tab=repositories"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub"></a>
   <img src="https://img.shields.io/badge/Adobe-B81C23?style=for-the-badge&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgd2lkdGg9IjI0IiBoZWlnaHQ9IjI0Ij48cGF0aCBmaWxsPSIjZmZmIiBkPSJNMiAzaDhMMiAyMVYzem0xMiAwaDh2MThMMTQgM3ptLTIgOCA1IDEwaC00bC0xLjItMi44SDguNkwxMiAxMXoiLz48L3N2Zz4%3D" alt="Adobe">
